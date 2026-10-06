@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF3C9"/><stop offset=".4" stop-color="#EBC96A"/><stop offset=".75" stop-color="#C4962F"/><stop offset="1" stop-color="#F4DA8E"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#14141B"/><svg x="10" y="9" width="44" height="46" viewBox="-170 -180 340 360">
+      <defs>
+        <linearGradient id="fTop" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#5465B4"/><stop offset="1" stop-color="#8191DA"/></linearGradient>
+        <linearGradient id="fUp" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3E4C95"/><stop offset="1" stop-color="#5D6EBE"/></linearGradient>
+        <linearGradient id="fSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36448A"/><stop offset="1" stop-color="#2A3570"/></linearGradient>
+        <linearGradient id="fLow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#28336B"/><stop offset="1" stop-color="#1A2350"/></linearGradient>
+        <radialGradient id="fTable" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#34438C"/><stop offset=".6" stop-color="#1D2657"/><stop offset="1" stop-color="#141B40"/></radialGradient>
+      </defs>
+      <g transform="scale(1,-1)">
+        <polygon points="-92,172 92,172 48,89 -48,89" fill="url(#fTop)"/>
+        <polygon points="92,172 158,100 82,52 48,89" fill="url(#fUp)"/>
+        <polygon points="158,100 158,-100 82,-52 82,52" fill="url(#fSide)"/>
+        <polygon points="158,-100 92,-172 48,-89 82,-52" fill="url(#fLow)"/>
+        <polygon points="92,-172 -92,-172 -48,-89 48,-89" fill="#182048"/>
+        <polygon points="-92,-172 -158,-100 -82,-52 -48,-89" fill="url(#fLow)"/>
+        <polygon points="-158,-100 -158,100 -82,52 -82,-52" fill="url(#fSide)"/>
+        <polygon points="-158,100 -92,172 -48,89 -82,52" fill="url(#fUp)"/>
+        <polygon points="-48,89 48,89 82,52 82,-52 48,-89 -48,-89 -82,-52 -82,52" fill="url(#fTable)"/>
+        <polygon points="-40,80 6,80 -60,-30 -74,-12 -74,46" fill="#fff" fill-opacity=".07"/>
+        <polygon points="-48,89 48,89 82,52 82,-52 48,-89 -48,-89 -82,-52 -82,52" fill="none" stroke="url(#gGold)" stroke-width="9"/>
+        <path d="M-92,172 L92,172 L158,100 L158,-100" stroke="#fff" stroke-opacity=".10" stroke-width="1.2" fill="none"/>
+      </g>
+    </svg></svg>

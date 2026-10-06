@@ -3,203 +3,183 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RxOnyx — Pharmacy performance software</title>
-<meta name="description" content="RxOnyx reads your pharmacy system's data and turns it into decisions that raise performance and grow profit.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0D%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22104%22%20fill%3D%22%2314141B%22%2F%3E%0D%0A%20%20%3Cg%20transform%3D%22translate(45.7%2C356.5)%20scale(0.365%2C-0.365)%22%20fill%3D%22%23C9A227%22%3E%0D%0A%20%20%20%20%3Cpath%20d%3D%22M83%200V700H382Q528%20700%20609.0%20632.5Q690%20565%20690%20446Q690%20368%20653.0%20311.5Q616%20255%20548.0%20225.0Q480%20195%20386%20195H173L245%20266V0ZM528%200%20353%20254H526L703%200ZM245%20248%20173%20324H377Q452%20324%20489.0%20356.5Q526%20389%20526%20446Q526%20504%20489.0%20536.0Q452%20568%20377%20568H173L245%20645Z%22%2F%3E%0D%0A%20%20%20%20%3Cg%20transform%3D%22translate(700%2C-150)%20scale(0.62)%22%3E%3Cpath%20d%3D%22M4%200%20245%20316%20242%20230%2011%20538H186L332%20337L266%20335L417%20538H583L351%20233V317L591%200H414L261%20214L326%20205L174%200Z%22%2F%3E%3C%2Fg%3E%0D%0A%20%20%3C%2Fg%3E%0D%0A%3C%2Fsvg%3E">
+<title>RxOnyx — Pharmacy growth platform</title>
+<meta name="description" content="RxOnyx works on top of the pharmacy system you already have and turns its data into sales. Try the 3-day demo.">
+<meta name="theme-color" content="#0B0B10">
+<link rel="canonical" href="https://rxonyx.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RxOnyx">
+<meta property="og:url" content="https://rxonyx.com/">
+<meta property="og:title" content="RxOnyx — Pharmacy growth platform">
+<meta property="og:description" content="Sell more. Keep every patient. Own every season. Try the 3-day demo.">
+<meta property="og:image" content="https://rxonyx.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#C9A227;--gold-dark:#B08E1F;--bg:#FFFFFF;--surface:#F7F9FA;--line:#E3E8EC;--ink:#1F2A33;--ink2:#66747E;--head:#14141B;--chartline:#1E2A5A;--footbg:#14141B;--footink:#B7BFC7;--tilering:transparent;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E0E12;--surface:#17171F;--line:#2A2A36;--ink:#E6E9EE;--ink2:#A3ACB6;--head:#FFFFFF;--chartline:#8496DC;--footbg:#0A0A0D;--footink:#8E97A1;--tilering:#33333F;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0E0E12;--surface:#17171F;--line:#2A2A36;--ink:#E6E9EE;--ink2:#A3ACB6;--head:#FFFFFF;--chartline:#8496DC;--footbg:#0A0A0D;--footink:#8E97A1;--tilering:#33333F;color-scheme:dark}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Segoe UI",Inter,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+:root{--bg:#0A0A0F;--ink:#FFFFFF;--ink2:#B9BEC8;--ink3:#8E96A3;--line:rgba(255,255,255,.09);--gold:#E8C766;--wa:#1FAF5A;
+  --goldgrad:linear-gradient(100deg,#FFF3C9 0%,#EBC96A 38%,#C4962F 70%,#F4DA8E 100%);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:16px/1.6 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background:radial-gradient(760px 480px at 82% 38%,rgba(232,199,102,.10),transparent 70%),radial-gradient(720px 620px at 0% 100%,rgba(61,75,140,.30),transparent 70%),linear-gradient(170deg,#0E0E14 0%,#08080C 100%) fixed;background-color:var(--bg)}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:var(--bg)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo svg{height:30px;width:auto;display:block}
-.logo .wm-dark{display:none}
-:root[data-theme="dark"] .logo .wm-light{display:none}:root[data-theme="dark"] .logo .wm-dark{display:block}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo .wm-light{display:none}:root:not([data-theme="light"]) .logo .wm-dark{display:block}}
-.right{display:flex;align-items:center;gap:10px}
-.nav a.cta{font-weight:600;font-size:14px;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 16px}
-.nav a.cta:hover{border-color:var(--ink2)}
-.tgl{width:38px;height:38px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
-.tgl:hover{border-color:var(--ink2)}
-.tgl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tgl .sun{display:none}
-:root[data-theme="dark"] .tgl .sun{display:block}:root[data-theme="dark"] .tgl .moon{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tgl .sun{display:block}:root:not([data-theme="light"]) .tgl .moon{display:none}}
-.hero{padding:88px 0 56px;text-align:center}
-.hero .gem{display:inline-block;border-radius:18px;overflow:hidden;margin-bottom:26px;box-shadow:0 0 0 1px var(--tilering)}
-.hero .gem svg{display:block}
-h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px;color:var(--head);font-weight:700}
-.hero p{font-size:18px;color:var(--ink2);max-width:560px;margin:0 auto 32px}
-.btn{display:inline-block;background:var(--gold);color:#14141B;font-weight:700;font-size:16px;padding:14px 28px;border-radius:10px}
-.btn:hover{background:var(--gold-dark)}
-.chart{padding:24px 0 72px}
-.chart .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 28px 24px}
-.chart svg{width:100%;height:auto;display:block}
-.chart .lines{text-align:center;margin-top:22px}
-.chart .lines b{display:block;font-size:22px;color:var(--head);letter-spacing:-.01em}
-.chart .lines span{display:block;font-size:16px;color:var(--ink2);margin-top:6px}
-.three{padding:0 0 72px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.item{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg)}
-.item i{display:block;width:32px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:16px}
-.item b{display:block;font-size:17px;color:var(--head);margin-bottom:6px}
-.item p{margin:0;color:var(--ink2);font-size:15px}
-.contact{padding:56px 0 72px;text-align:center;border-top:1px solid var(--line)}
-.contact h2{font-size:26px;margin:0 0 8px;color:var(--head);letter-spacing:-.01em}
-.contact p{color:var(--ink2);margin:0 0 24px}
-footer{background:var(--footbg);color:var(--footink);padding:36px 0;font-size:13px}
-footer .row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer .wm svg{height:24px;width:auto;display:block}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:56px 0 40px}}
+svg{display:block}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 28px}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo svg{height:30px;width:auto}
+.top-r{display:flex;align-items:center;gap:12px}
+.ghost{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink2);border:1px solid var(--line);border-radius:10px;padding:9px 14px}
+.ghost:hover{color:#fff;border-color:rgba(255,255,255,.22)}
+.ghost svg{width:18px;height:18px}
+
+.b-gold,.b-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:12px;transition:transform .15s ease,filter .15s ease}
+.b-gold{background:var(--goldgrad);color:#14141B}
+.b-wa{background:var(--wa);color:#fff}
+.b-gold:hover,.b-wa:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.b-gold svg{width:15px;height:13px}
+.b-wa svg{width:21px;height:21px}
+header .b-gold{font-size:14px;padding:10px 18px;border-radius:10px}
+
+main{flex:1;display:flex;align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--ink3)}
+h1{font-weight:800;font-size:clamp(40px,4.4vw,58px);line-height:1.03;letter-spacing:-.035em;margin-top:18px}
+h1 span{display:block;white-space:nowrap}
+h1 i{font-style:normal;margin-left:-.07em}
+h1 .g{color:var(--gold)}
+.lede{margin-top:22px;max-width:520px;font-size:clamp(17px,1.6vw,19px);color:var(--ink2)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.cta a{font-size:16.5px;padding:15px 26px;min-height:54px}
+.micro{margin-top:12px;font-size:13.5px;color:var(--ink3)}
+
+.panel{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border-radius:22px;padding:22px 22px 8px}
+.panel-h{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--ink3);font-weight:600}
+.panel-h b{color:#fff;font-size:15px}
+.chart{width:100%;height:auto;margin-top:10px;overflow:visible}
+.chart text{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;fill:#fff;font-size:5px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:56px}
+.pillars div{border-top:1px solid var(--line);padding-top:20px}
+.pillars b{display:flex;align-items:center;gap:10px;font-size:17px;letter-spacing:-.01em}
+.pillars b i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.pillars p{margin-top:6px;font-size:15px;color:var(--ink2)}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px;font-size:13.5px;color:var(--ink3)}
+footer .r{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{display:inline-flex;align-items:center;gap:7px;color:var(--ink2)}
+footer a:hover{color:#fff}
+footer a svg{width:16px;height:16px}
+
+.mbar{display:none}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:36px;padding-top:24px;padding-bottom:40px}
+  .pillars{grid-template-columns:1fr;gap:0;padding-bottom:40px}
+  .pillars div{padding:16px 0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  header .wrap{height:64px}
+  .logo svg{height:24px}
+  .ghost{display:none}
+  h1{font-size:8.6vw}
+  header .b-gold{padding:9px 14px;font-size:13.5px}
+  .cta{flex-direction:column}
+  .cta a{width:100%}
+  .chart text{font-size:7px}
+  .panel{padding:16px 14px 4px;border-radius:18px}
+  footer .wrap{flex-direction:column;align-items:flex-start;padding-bottom:96px}
+  .mbar{display:flex;transform:translateY(110%);transition:transform .25s ease;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,15,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .mbar.show{transform:none}
+  .mbar .b-gold{flex:1;font-size:16px;min-height:50px}
+  .mbar .b-wa{width:50px;height:50px;flex:none}
+  .mbar .b-wa svg{width:26px;height:26px}
+}
 </style>
 </head>
-<body id="top">
-
-<header><div class="wrap nav">
-  <a class="logo" href="#top"><span class="wm-light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4360 1060" width="872" height="212">
-  <g transform="translate(60,860) scale(1,-1)">
-    <g fill="#C9A227">
-      <path d="M83 0V700H382Q528 700 609.0 632.5Q690 565 690 446Q690 368 653.0 311.5Q616 255 548.0 225.0Q480 195 386 195H173L245 266V0ZM528 0 353 254H526L703 0ZM245 248 173 324H377Q452 324 489.0 356.5Q526 389 526 446Q526 504 489.0 536.0Q452 568 377 568H173L245 645Z"/>
-      <g transform="translate(700,-150) scale(0.62)"><path d="M4 0 245 316 242 230 11 538H186L332 337L266 335L417 538H583L351 233V317L591 0H414L261 214L326 205L174 0Z"/></g>
-    </g>
-    <polygon points="1325,712 1769,712 1663,540 1431,540" fill="#2A3768"/>
-    <polygon points="1769,712 1930,561 1746,461 1663,540" fill="#242F60"/>
-    <polygon points="1930,561 1930,145 1746,245 1746,461" fill="#1E2A5A"/>
-    <polygon points="1930,145 1769,-6 1663,166 1746,245" fill="#1A2550"/>
-    <polygon points="1769,-6 1325,-6 1431,166 1663,166" fill="#162045"/>
-    <polygon points="1325,-6 1164,145 1348,245 1431,166" fill="#1A2550"/>
-    <polygon points="1164,145 1164,561 1348,461 1348,245" fill="#1E2A5A"/>
-    <polygon points="1164,561 1325,712 1431,540 1348,461" fill="#242F60"/>
-    <polygon points="1431,540 1663,540 1746,461 1746,245 1663,166 1431,166 1348,245 1348,461" fill="none" stroke="#C9A227" stroke-width="22" stroke-linejoin="miter"/>
-    <g fill="#1E2A5A">
-      <g transform="translate(1957,0)"><path d="M83 0V700H217L630 196H565V700H725V0H592L178 504H243V0Z"/></g>
-      <g transform="translate(2786,0)"><path d="M257 0V286L294 188L-14 700H158L394 307H295L532 700H691L383 188L419 286V0Z"/></g>
-      <g transform="translate(3529,0)"><path d="M3 0 304 415V297L16 700H200L399 419L322 418L518 700H694L408 304V420L711 0H524L318 297H392L189 0Z"/></g>
-    </g>
-  </g>
-</svg></span><span class="wm-dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4360 1060">
-  <g transform="translate(60,860) scale(1,-1)">
-    <g fill="#C9A227">
-      <path d="M83 0V700H382Q528 700 609.0 632.5Q690 565 690 446Q690 368 653.0 311.5Q616 255 548.0 225.0Q480 195 386 195H173L245 266V0ZM528 0 353 254H526L703 0ZM245 248 173 324H377Q452 324 489.0 356.5Q526 389 526 446Q526 504 489.0 536.0Q452 568 377 568H173L245 645Z"/>
-      <g transform="translate(700,-150) scale(0.62)"><path d="M4 0 245 316 242 230 11 538H186L332 337L266 335L417 538H583L351 233V317L591 0H414L261 214L326 205L174 0Z"/></g>
-    </g>
-    <polygon points="1325,712 1769,712 1663,540 1431,540" fill="#8496DC"/>
-    <polygon points="1769,712 1930,561 1746,461 1663,540" fill="#7A8CD4"/>
-    <polygon points="1930,561 1930,145 1746,245 1746,461" fill="#6E80CA"/>
-    <polygon points="1930,145 1769,-6 1663,166 1746,245" fill="#6274C0"/>
-    <polygon points="1769,-6 1325,-6 1431,166 1663,166" fill="#5668B4"/>
-    <polygon points="1325,-6 1164,145 1348,245 1431,166" fill="#6274C0"/>
-    <polygon points="1164,145 1164,561 1348,461 1348,245" fill="#6E80CA"/>
-    <polygon points="1164,561 1325,712 1431,540 1348,461" fill="#7A8CD4"/>
-    <polygon points="1431,540 1663,540 1746,461 1746,245 1663,166 1431,166 1348,245 1348,461" fill="none" stroke="#C9A227" stroke-width="22" stroke-linejoin="miter"/>
-    <g fill="#FFFFFF">
-      <g transform="translate(1957,0)"><path d="M83 0V700H217L630 196H565V700H725V0H592L178 504H243V0Z"/></g>
-      <g transform="translate(2786,0)"><path d="M257 0V286L294 188L-14 700H158L394 307H295L532 700H691L383 188L419 286V0Z"/></g>
-      <g transform="translate(3529,0)"><path d="M3 0 304 415V297L16 700H200L399 419L322 418L518 700H694L408 304V420L711 0H524L318 297H392L189 0Z"/></g>
-    </g>
-  </g>
-</svg></span></a>
-  <span class="right">
-    <a class="cta" href="#contact">Request a demo</a>
-    <button class="tgl" type="button" id="tgl" aria-label="Toggle dark mode" title="Dark / light">
-      <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-    </button>
-  </span>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wmDark" viewBox="0 0 4360 1060">
+      <g transform="translate(60,860) scale(1,-1)">
+        <g fill="#C9A227"><path d="M83 0V700H382Q528 700 609.0 632.5Q690 565 690 446Q690 368 653.0 311.5Q616 255 548.0 225.0Q480 195 386 195H173L245 266V0ZM528 0 353 254H526L703 0ZM245 248 173 324H377Q452 324 489.0 356.5Q526 389 526 446Q526 504 489.0 536.0Q452 568 377 568H173L245 645Z"/><g transform="translate(700,-150) scale(0.62)"><path d="M4 0 245 316 242 230 11 538H186L332 337L266 335L417 538H583L351 233V317L591 0H414L261 214L326 205L174 0Z"/></g></g>
+        <polygon points="1325,712 1769,712 1663,540 1431,540" fill="#8496DC"/><polygon points="1769,712 1930,561 1746,461 1663,540" fill="#7A8CD4"/><polygon points="1930,561 1930,145 1746,245 1746,461" fill="#6E80CA"/><polygon points="1930,145 1769,-6 1663,166 1746,245" fill="#6274C0"/><polygon points="1769,-6 1325,-6 1431,166 1663,166" fill="#5668B4"/><polygon points="1325,-6 1164,145 1348,245 1431,166" fill="#6274C0"/><polygon points="1164,145 1164,561 1348,461 1348,245" fill="#6E80CA"/><polygon points="1164,561 1325,712 1431,540 1348,461" fill="#7A8CD4"/>
+        <polygon points="1431,540 1663,540 1746,461 1746,245 1663,166 1431,166 1348,245 1348,461" fill="none" stroke="#C9A227" stroke-width="22"/>
+        <g fill="#FFFFFF"><g transform="translate(1957,0)"><path d="M83 0V700H217L630 196H565V700H725V0H592L178 504H243V0Z"/></g><g transform="translate(2786,0)"><path d="M257 0V286L294 188L-14 700H158L394 307H295L532 700H691L383 188L419 286V0Z"/></g><g transform="translate(3529,0)"><path d="M3 0 304 415V297L16 700H200L399 419L322 418L518 700H694L408 304V420L711 0H524L318 297H392L189 0Z"/></g></g>
+      </g>
+    </symbol>
+<symbol id="waIcon" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M17.3 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></symbol>
+</defs></svg>
+<header><div class="wrap">
+  <a class="logo" href="/" aria-label="RxOnyx"><svg viewBox="0 0 4360 1060" width="123" height="30"><use href="#wmDark"/></svg></a>
+  <div class="top-r">
+    <a class="ghost" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a>
+    <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
+  </div>
 </div></header>
 
-<section class="hero"><div class="wrap">
-  <span class="gem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="72" height="72">
-  <rect width="512" height="512" rx="104" fill="#14141B"/>
-  <g transform="translate(256,256) scale(1,-1)">
-    <polygon points="-92,172 92,172 48,89 -48,89" fill="#3D4B8C"/>
-    <polygon points="92,172 158,100 82,52 48,89" fill="#374483"/>
-    <polygon points="158,100 158,-100 82,-52 82,52" fill="#313D78"/>
-    <polygon points="158,-100 92,-172 48,-89 82,-52" fill="#2B366C"/>
-    <polygon points="92,-172 -92,-172 -48,-89 48,-89" fill="#253061"/>
-    <polygon points="-92,-172 -158,-100 -82,-52 -48,-89" fill="#2B366C"/>
-    <polygon points="-158,-100 -158,100 -82,52 -82,-52" fill="#313D78"/>
-    <polygon points="-158,100 -92,172 -48,89 -82,52" fill="#374483"/>
-    <polygon points="-48,89 48,89 82,52 82,-52 48,-89 -48,-89 -82,-52 -82,52" fill="none" stroke="#C9A227" stroke-width="9" stroke-linejoin="miter"/>
-  </g>
-  <g transform="translate(186,286) scale(0.121,-0.121)" fill="#C9A227">
-    <path d="M83 0V700H382Q528 700 609.0 632.5Q690 565 690 446Q690 368 653.0 311.5Q616 255 548.0 225.0Q480 195 386 195H173L245 266V0ZM528 0 353 254H526L703 0ZM245 248 173 324H377Q452 324 489.0 356.5Q526 389 526 446Q526 504 489.0 536.0Q452 568 377 568H173L245 645Z"/>
-    <g transform="translate(700,-150) scale(0.62)"><path d="M4 0 245 316 242 230 11 538H186L332 337L266 335L417 538H583L351 233V317L591 0H414L261 214L326 205L174 0Z"/></g>
-  </g>
-</svg></span>
-  <h1>Your pharmacy already has the numbers.<br>RxOnyx turns them into profit.</h1>
-  <p>It reads the data your pharmacy system already produces and tells you what to do with it. Nothing to type in.</p>
-  <a class="btn" href="#contact">Request a demo</a>
-</div></section>
+<main><div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">PHARMACY GROWTH PLATFORM</div>
+      <h1><span>Sell more<i>.</i></span><span>Keep every patient<i>.</i></span><span class="g">Own every season<i>.</i></span></h1>
+      <p class="lede">RxOnyx works on top of the pharmacy system you already have and turns its data into sales.</p>
+      <div class="cta" id="cta">
+        <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx<svg viewBox="0 0 12 10"><path d="M1 5h9M6.5 1.5L10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>WhatsApp us</a>
+      </div>
+      <p class="micro">3-day demo · just your name and mobile</p>
+    </div>
+    <div class="panel" aria-hidden="true">
+      <div class="panel-h"><b>Pharmacy sales</b><span>with RxOnyx</span></div>
+      <svg class="chart" viewBox="0 0 182 64">
+        <defs>
+          <linearGradient id="cvArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8C766" stop-opacity=".30"/><stop offset="1" stop-color="#E8C766" stop-opacity="0"/></linearGradient>
+          <linearGradient id="cvLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4962F" stop-opacity=".35"/><stop offset=".55" stop-color="#EBC96A"/><stop offset="1" stop-color="#FFF3C9"/></linearGradient>
+          <radialGradient id="cvGlow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E8C766" stop-opacity=".55"/><stop offset="1" stop-color="#E8C766" stop-opacity="0"/></radialGradient>
+        </defs>
+        <g transform="translate(0,6)">
+          <g stroke="#fff" stroke-opacity=".06" stroke-width=".25"><path d="M0 14H182M0 28H182M0 42H182"/></g>
+          <path d="M2 52 C26 51 34 47 46 43 S70 38 82 32 S108 25 120 19 S152 8 180 3 L180 56 L2 56 Z" fill="url(#cvArea)"/>
+          <path d="M2 52 C26 51 34 47 46 43 S70 38 82 32 S108 25 120 19 S152 8 180 3" fill="none" stroke="url(#cvLine)" stroke-width="1.1" stroke-linecap="round"/>
+          <circle cx="46" cy="43" r="7" fill="url(#cvGlow)"/><circle cx="46" cy="43" r="2.2" fill="#14141B" stroke="#E8C766" stroke-width=".8"/>
+          <circle cx="100" cy="25.77" r="7" fill="url(#cvGlow)"/><circle cx="100" cy="25.77" r="2.2" fill="#14141B" stroke="#E8C766" stroke-width=".8"/>
+          <circle cx="152" cy="8.65" r="7" fill="url(#cvGlow)"/><circle cx="152" cy="8.65" r="2.2" fill="#14141B" stroke="#E8C766" stroke-width=".8"/>
+          <text x="42" y="37.6" text-anchor="end">WhatsApp</text><text x="96" y="20.4" text-anchor="end">Chronic patients</text><text x="148" y="3.4" text-anchor="end">Season prep</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+</div></main>
 
-<section class="chart"><div class="wrap"><div class="card">
-  <svg viewBox="0 0 960 300" role="img" aria-label="Performance rising over time">
-    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A227" stop-opacity=".22"/><stop offset="1" stop-color="#C9A227" stop-opacity="0"/></linearGradient></defs>
-    <g stroke="var(--line)" stroke-width="1"><line x1="40" y1="60" x2="920" y2="60"/><line x1="40" y1="120" x2="920" y2="120"/><line x1="40" y1="180" x2="920" y2="180"/><line x1="40" y1="240" x2="920" y2="240"/></g>
-    <path d="M40 232 C 160 226, 240 214, 320 200 S 480 168, 560 146 S 720 96, 800 76 S 880 52, 920 44 L 920 260 L 40 260 Z" fill="url(#g)"/>
-    <path d="M40 232 C 160 226, 240 214, 320 200 S 480 168, 560 146 S 720 96, 800 76 S 880 52, 920 44" fill="none" stroke="var(--chartline)" stroke-width="3.5" stroke-linecap="round"/>
-    <circle cx="920" cy="44" r="7" fill="#C9A227" stroke="var(--surface)" stroke-width="3"/>
-  </svg>
-  <div class="lines">
-    <b>We raise pharmacy performance.</b>
-    <span>Fewer expiries, fewer stockouts, sharper buying — and a profit line that moves the right way.</span>
-  </div>
-</div></div></section>
+<div class="wrap">
+  <section class="pillars">
+    <div><b><i></i>WhatsApp that sells</b><p>Customers ask; RxOnyx answers from your live stock — day and night.</p></div>
+    <div><b><i></i>Patients who return</b><p>Each patient gets a refill reminder before their pack runs out.</p></div>
+    <div><b><i></i>Ahead of every season</b><p>Your own seasons, found in your sales — stocked before the rush.</p></div>
+  </section>
+</div>
 
-<section class="three"><div class="wrap"><div class="grid">
-  <div class="item"><i></i><b>Expiry &amp; returns</b><p>Know what expires, when, and how much it is worth — before the return window closes.</p></div>
-  <div class="item"><i></i><b>Ordering</b><p>A suggested order from real sales velocity, with the reason behind every quantity.</p></div>
-  <div class="item"><i></i><b>Customers</b><p>Chronic patients due for a refill, and the ones who stopped coming — before they are gone.</p></div>
-</div></div></section>
-
-<section class="contact" id="contact"><div class="wrap">
-  <h2>See it on your own pharmacy&#39;s data</h2>
-  <p>One file from your pharmacy system. A live walkthrough, no commitment.</p>
-  <a class="btn" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">Message us on WhatsApp</a>
-</div></section>
-
-<footer><div class="wrap row">
-  <span class="wm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4360 1060">
-  <g transform="translate(60,860) scale(1,-1)">
-    <g fill="#C9A227">
-      <path d="M83 0V700H382Q528 700 609.0 632.5Q690 565 690 446Q690 368 653.0 311.5Q616 255 548.0 225.0Q480 195 386 195H173L245 266V0ZM528 0 353 254H526L703 0ZM245 248 173 324H377Q452 324 489.0 356.5Q526 389 526 446Q526 504 489.0 536.0Q452 568 377 568H173L245 645Z"/>
-      <g transform="translate(700,-150) scale(0.62)"><path d="M4 0 245 316 242 230 11 538H186L332 337L266 335L417 538H583L351 233V317L591 0H414L261 214L326 205L174 0Z"/></g>
-    </g>
-    <polygon points="1325,712 1769,712 1663,540 1431,540" fill="#8496DC"/>
-    <polygon points="1769,712 1930,561 1746,461 1663,540" fill="#7A8CD4"/>
-    <polygon points="1930,561 1930,145 1746,245 1746,461" fill="#6E80CA"/>
-    <polygon points="1930,145 1769,-6 1663,166 1746,245" fill="#6274C0"/>
-    <polygon points="1769,-6 1325,-6 1431,166 1663,166" fill="#5668B4"/>
-    <polygon points="1325,-6 1164,145 1348,245 1431,166" fill="#6274C0"/>
-    <polygon points="1164,145 1164,561 1348,461 1348,245" fill="#6E80CA"/>
-    <polygon points="1164,561 1325,712 1431,540 1348,461" fill="#7A8CD4"/>
-    <polygon points="1431,540 1663,540 1746,461 1746,245 1663,166 1431,166 1348,245 1348,461" fill="none" stroke="#C9A227" stroke-width="22" stroke-linejoin="miter"/>
-    <g fill="#FFFFFF">
-      <g transform="translate(1957,0)"><path d="M83 0V700H217L630 196H565V700H725V0H592L178 504H243V0Z"/></g>
-      <g transform="translate(2786,0)"><path d="M257 0V286L294 188L-14 700H158L394 307H295L532 700H691L383 188L419 286V0Z"/></g>
-      <g transform="translate(3529,0)"><path d="M3 0 304 415V297L16 700H200L399 419L322 418L518 700H694L408 304V420L711 0H524L318 297H392L189 0Z"/></g>
-    </g>
-  </g>
-</svg></span>
-  <span>&copy; 2026 RxOnyx &middot; Pharmacy performance software &middot; Egypt</span>
+<footer><div class="wrap">
+  <span>© 2026 RxOnyx · Egypt</span>
+  <span class="r"><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a><a href="https://app.rxonyx.com/demo">Try the 3-day demo</a></span>
 </div></footer>
 
+<div class="mbar">
+  <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
+  <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg><use href="#waIcon"/></svg></a>
+</div>
 <script>
-(function(){
-  var root=document.documentElement,key='rxonyx-theme';
-  try{var saved=localStorage.getItem(key);if(saved==='dark'||saved==='light')root.setAttribute('data-theme',saved);}catch(e){}
-  document.getElementById('tgl').addEventListener('click',function(){
-    var sys=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var cur=root.getAttribute('data-theme')||(sys?'dark':'light');
-    var next=cur==='dark'?'light':'dark';
-    root.setAttribute('data-theme',next);
-    try{localStorage.setItem(key,next);}catch(e){}
-  });
-})();
+(function(){var bar=document.querySelector('.mbar'),cta=document.getElementById('cta');
+  if(!('IntersectionObserver' in window)){bar.classList.add('show');return;}
+  new IntersectionObserver(function(e){bar.classList.toggle('show',!e[0].isIntersecting);}).observe(cta);})();
 </script>
 </body>
 </html>
