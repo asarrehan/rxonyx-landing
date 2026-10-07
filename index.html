@@ -54,6 +54,11 @@ h1{font-weight:800;font-size:clamp(40px,4.4vw,58px);line-height:1.03;letter-spac
 h1 span{display:block;white-space:nowrap}
 h1 i{font-style:normal;margin-left:-.07em}
 h1 .g{color:var(--gold)}
+.keep{display:inline-block;margin-top:28px;padding:12px 22px 12px 16px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(232,199,102,.13),rgba(232,199,102,0));border-radius:0 12px 12px 0}
+.keep b{display:block;font-size:clamp(21px,2.1vw,26px);font-weight:800;line-height:1.2;letter-spacing:-.02em}
+.keep b em{font-style:normal;color:var(--gold);white-space:nowrap}
+.keep b i{font-style:normal;margin-left:-.06em}
+.keep span{display:block;margin-top:4px;font-size:15px;color:var(--ink2)}
 .lede{margin-top:22px;max-width:520px;font-size:clamp(17px,1.6vw,19px);color:var(--ink2)}
 .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 .cta a{font-size:16.5px;padding:15px 26px;min-height:54px}
@@ -91,6 +96,8 @@ footer a svg{width:16px;height:16px}
   .logo svg{height:24px}
   .ghost{display:none}
   h1{font-size:8.6vw}
+  .keep{padding:12px 14px}
+  .keep span{font-size:14px}
   header .b-gold{padding:9px 14px;font-size:13.5px}
   .cta{flex-direction:column}
   .cta a{width:100%}
@@ -130,6 +137,7 @@ footer a svg{width:16px;height:16px}
     <div>
       <div class="eyebrow">PHARMACY GROWTH PLATFORM</div>
       <h1><span>Sell more<i>.</i></span><span>Keep every patient<i>.</i></span><span class="g">Own every season<i>.</i></span></h1>
+      <div class="keep"><b>Keep your system<i>.</i> <em>Grow your sales<i>.</i></em></b><span>Your pharmacy system and apps stay as they are.</span></div>
       <p class="lede">RxOnyx works on top of the pharmacy system you already have and turns its data into sales.</p>
       <div class="cta" id="cta">
         <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx<svg viewBox="0 0 12 10"><path d="M1 5h9M6.5 1.5L10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
