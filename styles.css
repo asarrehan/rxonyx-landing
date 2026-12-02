@@ -125,6 +125,53 @@ a.feat:hover{border-color:rgba(232,199,102,.35)}
 .lk{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #C4962F;border-radius:10px;padding:9px 13px;font-size:14px;font-weight:600}
 .lk svg{width:15px;height:15px}
 .blur{filter:blur(4px)}
+.vis:has(.illu){padding-top:32px}
+
+/* charts: the drawing has no text; labels are real text so they read on a phone */
+.chart{display:flex;flex-direction:column;gap:8px;height:100%;justify-content:center}
+.ch-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:13px;font-weight:600;color:#14141B}
+.ch-key span{display:inline-flex;align-items:center;gap:6px}
+.ch-key i{width:12px;height:12px;border-radius:3px;display:block}
+.ch-key .k1{background:#EBC96A}
+.ch-key .k2{background:rgba(30,42,90,.14);border:1px dashed rgba(30,42,90,.55)}
+.ch-peak{margin-left:auto;background:#15805D;color:#fff;border-radius:999px;padding:3px 10px 3px 7px;font-size:12.5px;font-weight:700}
+.ch-peak svg{width:13px;height:13px}
+.ch-plot{position:relative}
+.ch-plot svg{display:block;width:100%;height:clamp(110px,16vw,170px)}
+.ch-dot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;border:2.5px solid #15805D}
+.ch-axis{display:grid;grid-template-columns:repeat(8,1fr);padding:0 3.25%;font-size:12px;color:#5C6573;text-align:center}
+.ch-axis span{white-space:nowrap}
+.pf{display:flex;flex-direction:column;gap:12px;height:100%;justify-content:center}
+.pf-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pf-chips span{font-size:12.5px;font-weight:600;color:#535C69;background:#fff;border:1px solid #E4E7EC;border-radius:999px;padding:4px 11px}
+.pf-chips .on{background:#14141B;border-color:#14141B;color:#E8C766}
+.pf svg{display:block;width:100%;height:clamp(100px,14vw,150px)}
+.pf-key{display:flex;gap:18px;font-size:13px;font-weight:600;color:#535C69}
+.pf-key span{display:inline-flex;align-items:center;gap:7px}
+.pf-key i{display:block;width:18px;height:0;border-top:3px solid #C4962F}
+.pf-key .k2{border-top:2px dashed #8A929E}
+.br{display:flex;flex-direction:column;align-items:center;height:100%;justify-content:center}
+.br-owner{background:#14141B;color:#fff;border-radius:10px;padding:8px 18px;text-align:center}
+.br-owner b{display:block;font-size:14px}
+.br-owner small{display:block;font-size:12px;color:#E8C766}
+.br-lines{display:block;width:66%;height:30px}
+.br-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%}
+.br-row > div{background:#fff;border:1px solid #E4E7EC;border-radius:10px;padding:10px 12px;text-align:center}
+.br-row b{display:block;font-size:13.5px}
+.br-row i{display:flex;gap:4px;margin-top:8px;justify-content:center}
+.br-row s{display:block;height:5px;border-radius:3px;background:#1FA67A}
+.br-row s.y{background:#E8C766}
+.tm{display:flex;flex-direction:column;gap:6px;height:100%;justify-content:center}
+.tm-h,.tm-r{display:grid;grid-template-columns:minmax(78px,1.3fr) repeat(4,minmax(0,1fr));align-items:center;gap:4px}
+.tm-h span{font-size:12px;font-weight:600;color:#535C69;text-align:center}
+.tm-r{background:#fff;border-radius:8px;padding:9px 10px}
+.tm-r b{font-size:13.5px}
+.tm-r i{justify-self:center;display:block}
+.tm-r i.ok{width:10px;height:6px;border-left:2.5px solid #15805D;border-bottom:2.5px solid #15805D;transform:rotate(-45deg) translateY(-2px)}
+.tm-r i.no{width:10px;height:2px;border-radius:1px;background:#C3C9D2}
+
+/* how it works on a phone: the diagram as stacked boxes */
+.eng-m{display:none}
 
 /* ── inner pages ── */
 .page-h{padding:64px 0 8px;max-width:760px}
@@ -133,16 +180,16 @@ a.feat:hover{border-color:rgba(232,199,102,.35)}
 
 /* features page: an index beside the features, like a catalogue */
 .cat{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px;padding:48px 0 24px;align-items:start}
-.cat-ix{position:sticky;top:96px;border-top:1px solid var(--line2);padding-top:18px}
-.cat-ix p{font-size:13px;font-weight:700;color:var(--ink3);margin:18px 0 6px}
+.cat-ix{position:sticky;top:96px;border-top:1px solid var(--line2);padding-top:16px;max-height:calc(100vh - 112px);overflow-y:auto;scrollbar-width:thin}
+.cat-ix p{font-size:13px;font-weight:700;color:var(--ink3);margin:14px 0 4px}
 .cat-ix p:first-child{margin-top:0}
-.cat-ix a{display:block;font-size:14.5px;color:var(--ink2);padding:5px 0 5px 12px;border-left:2px solid transparent}
+.cat-ix a{display:block;font-size:14.5px;color:var(--ink2);padding:4px 0 4px 12px;border-left:2px solid transparent}
 .cat-ix a:hover{color:#fff}
 .cat-ix a.on{color:#fff;border-left-color:var(--gold)}
 .grp{padding-top:8px}
 .grp + .grp{margin-top:72px}
 .grp > h2{font-size:clamp(26px,2.6vw,34px);margin-top:0;padding-bottom:18px;border-bottom:1px solid var(--line2)}
-.fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line)}
+.fx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line)}
 .fx h3{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
 .fx p{margin-top:10px;font-size:16.5px;color:var(--ink2);max-width:470px}
 .fx .name{font-size:14px;font-weight:700;color:var(--gold);margin-bottom:6px}
@@ -151,6 +198,7 @@ a.feat:hover{border-color:rgba(232,199,102,.35)}
 .fx li::before{content:'';position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
 .fx li b{color:#fff}
 .fx .vis{aspect-ratio:auto;min-height:250px}
+.fx:nth-of-type(even) > .vis{order:-1}
 
 /* how it works */
 .engine{margin-top:44px;border:1px solid var(--line);background:#111118;border-radius:22px;padding:34px 36px}
@@ -208,6 +256,8 @@ footer a svg{width:16px;height:16px}
   .cat-ix a{flex:none;border:1px solid var(--line2);border-radius:999px;padding:7px 13px;font-size:14px}
   .cat-ix a.on{border-color:var(--gold)}
   .fx{grid-template-columns:1fr;gap:20px}
+  .fx:nth-of-type(even) > .vis{order:0}
+  .fx .vis{min-height:0}
 }
 @media (max-width:600px){
   .wrap{padding:0 16px}
@@ -231,8 +281,19 @@ footer a svg{width:16px;height:16px}
   .row small,.m-note{font-size:13px}
   .illu{font-size:11px}
   .feat{padding:12px 12px 20px}
-  .engine{padding:18px 12px;overflow-x:auto}
-  .engine svg{min-width:700px}
+  .engine{padding:16px 14px}
+  .engine > svg{display:none}
+  .eng-m{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+  .em-box{border:1px solid #34343F;background:linear-gradient(180deg,#23232F,#1A1A23);border-radius:14px;padding:14px 16px;text-align:center}
+  .em-box b{display:block;font-size:17px}
+  .em-box small{display:block;margin-top:4px;font-size:13.5px;color:#B9BEC8}
+  .em-core svg{width:44px;height:auto;margin:0 auto 8px}
+  .em-arrow{align-self:center;font-size:13px;font-weight:700;color:var(--gold);padding:2px 0 14px;position:relative}
+  .em-arrow::after{content:'';position:absolute;left:50%;bottom:0;width:8px;height:8px;margin-left:-4px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg)}
+  .em-out{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .em-out div{border:1px solid #34343F;background:#1A1A23;border-radius:12px;padding:12px}
+  .em-out b{display:block;font-size:15px}
+  .em-out small{display:block;margin-top:2px;font-size:13px;color:#B9BEC8}
   .faq summary{padding:16px;font-size:16px}
   .faq details p{padding:0 16px 18px}
   .final{margin:64px 0 48px;padding:44px 18px}
