@@ -124,7 +124,7 @@ a.feat:hover{border-color:rgba(232,199,102,.35)}
 .m-cap{font-size:12px;font-weight:700;color:#7A5D10}
 .lk{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #C4962F;border-radius:10px;padding:9px 13px;font-size:14px;font-weight:600}
 .lk svg{width:15px;height:15px}
-.blur{filter:blur(4px)}
+.blur{filter:blur(2px)}
 .vis:has(.illu){padding-top:32px}
 
 /* charts: the drawing has no text; labels are real text so they read on a phone */
