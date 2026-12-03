@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="review">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261202a">
+<link rel="stylesheet" href="styles.css?v=20261203a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -93,18 +93,12 @@
       </div>
       <p class="micro">3-day demo · just your name and mobile</p>
     </div>
-    <div class="win" aria-hidden="true">
-      <div class="win-bar"><i></i><i></i><i></i><span>app.rxonyx.com</span></div>
-      <div class="win-view">
-        <div class="win-side"><svg viewBox="0 0 4360 1060"><use href="#wmLight"/></svg><b>Home</b><b class="on">Order</b><b>Stock lookup</b><b>Season prep</b><b>Patients</b><b>Returns</b></div>
-        <div class="win-main">
-          <div class="m-h"><b>Smart order</b><span>Supplier A</span></div>
-          <div class="row"><span><b>Concor 5mg</b><small>Sells 6 a week · 2 left</small></span><em>×6</em></div>
-          <div class="row"><span><b>Panadol Advance</b><small>Asked on WhatsApp</small></span><em>×2</em></div>
-          <div class="row"><span><b>Augmentin 1g</b><small>Season starts soon</small></span><em>×10</em></div>
-          <div class="send"><svg><use href="#waIcon"/></svg>Send to supplier on WhatsApp</div>
-        </div>
-      </div>
+    <div class="hp">
+      <div class="hp-h">Today, in the demo pharmacy</div>
+      <div class="hp-r"><b>3,531<small> EGP</small></b><span>Order ready — every line with its reason</span></div>
+      <div class="hp-r"><b>17<small> patients</small></b><span>Due for their refill within 4 days</span></div>
+      <div class="hp-r"><b>4<small> chats</small></b><span>On WhatsApp, waiting for your reply</span></div>
+      <div class="hp-r"><b>65,586<small> EGP</small></b><span>Stock that will expire before it sells</span></div>
     </div>
   </section>
 
@@ -124,86 +118,42 @@
       <div class="step"><div class="no">02</div><h3>Analyse</h3><p>Every item, every day: how fast it sells, when it expires, who buys it.</p></div>
       <div class="step"><div class="no">03</div><h3>Act</h3><p>Clear actions in plain words: what to order, who to remind, what to move.</p></div>
     </div>
-    <a class="more" href="how-it-works.html"><span class="new">How RxOnyx works</span></a>
+    <a class="more" href="how-it-works.html">How RxOnyx works</a>
   </section>
 
   <section class="sec" id="features">
-    <div class="sec-h"><h2>Every screen, from your own data<i>.</i></h2></div>
+    <div class="sec-h"><h2>Every screen, from your own data<i>.</i></h2><p class="sub">Every number below is from the demo pharmacy.</p></div>
     <div class="feats">
-      <a class="feat" href="features.html#smart-order">
-        <div class="vis"><div class="m-h"><b>Smart order</b><span>Supplier A</span></div>
-          <div class="row"><span><b>Concor 5mg</b><small>Sells 6 a week · 2 left</small></span><em>×6</em></div>
-          <div class="row"><span><b>Panadol Advance</b><small>Asked on WhatsApp</small></span><em>×2</em></div>
-          <div class="row"><span><b>Augmentin 1g</b><small>Season starts soon</small></span><em>×10</em></div>
-          <div class="send"><svg><use href="#waIcon"/></svg>Send to supplier on WhatsApp</div></div>
-        <span class="tag">SMART ORDER</span><h3>Any period. A reason for every line.</h3><p>You choose the days. RxOnyx fills each quantity from real sales, split by supplier.</p>
-      </a>
-      <a class="feat" href="features.html#chronic">
-        <div class="vis"><div class="m-cap">Due within 4 days</div>
-          <div class="row wa3 sel"><span><b>Ahmed A.</b><small>Concor 5mg</small></span><span class="due t">Today</span><svg class="wa-i"><use href="#waIcon"/></svg></div>
-          <div class="row wa3"><span><b>Mona S.</b><small>Glucophage 1000</small></span><span class="due">2 days</span><svg class="wa-i"><use href="#waIcon"/></svg></div>
-          <div class="row wa3"><span><b>Hassan K.</b><small>Amaryl 2mg</small></span><span class="due">4 days</span><svg class="wa-i"><use href="#waIcon"/></svg></div></div>
+      <a class="feat" href="features.html#whatsapp">
+        <div class="vis gx"><div class="g-top"><b class="g-num">10<small> conversations</small></b><span class="g-line">on the pharmacy number today</span></div><div class="sp-bar"><i class="c-gold" style="width:60.0%"></i><i class="c-grey" style="width:40.0%"></i></div><div class="g-key"><span><i class="c-gold"></i>Replied <b>6</b></span><span><i class="c-grey"></i>Need your reply <b>4</b></span></div><div class="g-cap">Demo pharmacy · today</div></div>
+        <span class="tag">WHATSAPP ASSISTANT</span><h3>Answers while you serve the counter</h3><p>A customer asks at 11 pm if you have it. RxOnyx answers from your live stock, keeps one aside, and shares your hours and delivery. Anything medical goes to the pharmacist.</p>
+      </a><a class="feat" href="features.html#chronic">
+        <div class="vis gx"><div class="hbs"><div class="hb"><div class="hb-t"><span>Due within 4 days</span><b>17 patients</b></div><div class="hb-bar"><i style="width:22%"></i></div></div><div class="hb"><div class="hb-t"><span>Overdue</span><b>79 patients</b></div><div class="hb-bar"><i style="width:100%"></i></div></div><div class="hb"><div class="hb-t"><span>Lapsed — over 30 days late</span><b>41 patients</b></div><div class="hb-bar"><i style="width:52%"></i></div></div></div><div class="g-cap">Demo pharmacy · today</div></div>
         <span class="tag">CHRONIC PATIENTS</span><h3>Know who is due before they run out</h3><p>RxOnyx works out when each patient's pack runs out and lists who is due within days. Tap a name — the reminder is ready, with their medicines.</p>
-      </a>
-      <a class="feat" href="features.html#season">
-        <div class="vis"><div class="chart">
-          <div class="ch-key"><span><i class="k1"></i>Your stock</span><span><i class="k2"></i>Season demand</span><span class="ch-peak"><svg viewBox="0 0 12 12"><path d="M2.5 6.4l2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Stocked before the peak</span></div>
-          <div class="ch-plot"><svg viewBox="8 9 154 58" preserveAspectRatio="none" aria-hidden="true">
-            <defs><linearGradient id="sArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBC96A" stop-opacity=".75"/><stop offset="1" stop-color="#EBC96A" stop-opacity=".12"/></linearGradient></defs>
-            <g fill="#1E2A5A" fill-opacity=".14" stroke="#1E2A5A" stroke-opacity=".55" stroke-width=".5" stroke-dasharray="1.4 1"><rect x="16" y="56" width="12" height="10" rx="1.4"/><rect x="34" y="53" width="12" height="13" rx="1.4"/><rect x="52" y="48" width="12" height="18" rx="1.4"/><rect x="70" y="40" width="12" height="26" rx="1.4"/><rect x="88" y="31" width="12" height="35" rx="1.4"/><rect x="106" y="23" width="12" height="43" rx="1.4"/><rect x="124" y="19" width="12" height="47" rx="1.4"/><rect x="142" y="16" width="12" height="50" rx="1.4"/></g>
-            <path d="M14 53 C34 51 42 47 58 40 S78 26 94 21 S118 14.5 130 12.5 S150 10 156 9.5 L156 66 L14 66Z" fill="url(#sArea)"/>
-            <path d="M14 53 C34 51 42 47 58 40 S78 26 94 21 S118 14.5 130 12.5 S150 10 156 9.5" fill="none" stroke="#C4962F" stroke-width="1.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-            <line x1="8" y1="66" x2="162" y2="66" stroke="#C9CED6" stroke-width="1" vector-effect="non-scaling-stroke"/>
-          </svg>
-          <span class="ch-dot" style="left:55.8%;top:20.7%"></span></div>
-          <div class="ch-axis"><span>Month 1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
-        </div><span class="illu">ILLUSTRATIVE</span></div>
-        <span class="tag">SEASON PREP</span><h3>Your stock rises before demand does</h3><p>Season items are added to your order a month ahead — so the shelf is full when customers arrive, not after.</p>
-      </a>
-      <a class="feat" href="features.html#returns">
-        <div class="vis"><div class="m-h"><b>Won't sell before expiry</b><span>By date</span></div>
-          <div class="row"><span><b>Brufen 400</b><small>12 boxes won't sell in time</small></span><i class="act g">6–12 months</i></div>
-          <div class="row"><span><b>Cataflam 50</b><small>6 boxes won't sell in time</small></span><i class="act y">Under 6 months</i></div>
-          <div class="row"><span><b>Voltaren gel</b><small>3 tubes still on the shelf</small></span><i class="act n">Expired</i></div>
-          <div class="m-note">Each item with its quantity, value and supplier</div></div>
-        <span class="tag">RETURNS &amp; EXPIRY</span><h3>Sorted by time left</h3><p>Items your sales won't finish in time, with quantity, value, expiry month and supplier.</p>
-      </a>
-      <a class="feat" href="features.html#shield">
-        <div class="vis"><div class="m-h"><b>Pharmacy shield</b><span>Today</span></div>
-          <div class="row"><span><b>Stock</b><small>Items below zero</small></span><i class="act y">Check</i></div>
-          <div class="row"><span><b>Prices</b><small>Sold below cost</small></span><i class="act y">Check</i></div>
-          <div class="row"><span><b>Cheques</b><small>Due this week</small></span><i class="act n">Reminder</i></div></div>
+      </a><a class="feat" href="features.html#smart-order">
+        <div class="vis gx"><div class="g-top"><b class="g-num">3,531<small> EGP</small></b><span class="g-line">order ready · covers 7 days</span></div><div class="g-tiles"><div><b>22</b><span>items</span></div><div><b>23</b><span>boxes</span></div><div><b>5</b><span>suppliers</span></div></div><div class="g-note">8 items can come from another branch instead</div><div class="g-cap">Demo pharmacy · today</div></div>
+        <span class="tag">SMART ORDER</span><h3>Any period. A reason for every line.</h3><p>You choose the days. RxOnyx fills each quantity from real sales, split by supplier.</p>
+      </a><a class="feat" href="features.html#returns">
+        <div class="vis gx"><div class="hbs"><div class="hb"><div class="hb-t"><span>Expires in 6–12 months</span><b>65,586 EGP</b></div><div class="hb-bar"><i style="width:100%"></i></div><small>211 items</small></div><div class="hb"><div class="hb-t"><span>Under 6 months left</span><b>54,909 EGP</b></div><div class="hb-bar"><i style="width:84%"></i></div><small>164 items</small></div><div class="hb"><div class="hb-t"><span>Already expired</span><b>40,902 EGP</b></div><div class="hb-bar"><i style="width:62%"></i></div><small>108 items</small></div></div><div class="g-cap">Demo pharmacy · today</div></div>
+        <span class="tag">RETURNS &AMP; EXPIRY</span><h3>Sorted by time left</h3><p>Items your sales won't finish in time, with quantity, value, expiry month and supplier.</p>
+      </a><a class="feat" href="features.html#shield">
+        <div class="vis gx"><div class="g-top"><b class="g-num">4<small> checks</small></b><span class="g-line">need your decision · 4,714 EGP you could lose</span></div><div class="ck"><div><b>3</b><span>items sold below cost</span></div><div><b>4</b><span>items repriced</span></div><div><b>60</b><span>items with a margin below 10%</span></div><div><b>1</b><span>stock balance that doesn't match</span></div></div><div class="g-cap">Demo pharmacy · today</div></div>
         <span class="tag">PHARMACY SHIELD</span><h3>Daily checks</h3><p>Stock, prices, suppliers and cheques — only what needs attention shows up.</p>
-      </a>
-      <a class="feat" href="features.html#profit">
-        <div class="vis"><div class="m-h"><b>Profit</b><span>This month</span></div>
-          <div class="row"><span><b>Concor 5mg</b><small>Sells a lot at a thin margin</small></span><i class="act y">Thin margin</i></div>
-          <div class="row"><span><b>Supplier B</b><small>Less discount than Supplier A on the same item</small></span><i class="act n">Better offer</i></div>
-          <div class="m-note">Net profit after rent, payroll and expenses</div>
-          <span class="illu">ILLUSTRATIVE</span></div>
-        <span class="tag">PROFIT &amp; PERFORMANCE</span><h3>Where the money goes</h3><p>Your net profit after expenses, the items that sell a lot at a thin margin, and the supplier giving you less discount than others.</p>
-      </a>
-      <a class="feat" href="features.html#lookup">
-        <div class="vis"><div class="lk"><svg viewBox="0 0 10 10"><circle cx="4.2" cy="4.2" r="3" fill="none" stroke="#8A6A14" stroke-width="1.2"/><line x1="6.4" y1="6.4" x2="9" y2="9" stroke="#8A6A14" stroke-width="1.2" stroke-linecap="round"/></svg>panadol</div>
-          <div class="row"><span><b>Panadol Extra</b><small>12 boxes · exp 8/2027</small></span><i class="act g">In stock</i></div>
-          <div class="row"><span><b>Panadol Advance</b><small>Out here</small></span><i class="act y">At branch 2</i></div>
-          <span class="illu">ILLUSTRATIVE</span></div>
-        <span class="tag">STOCK LOOKUP</span><h3>Find any item</h3><p>Its stock and expiry in a second, and if you're out, which branch has it.</p>
-      </a>
-      <a class="feat" href="features.html#branches">
-        <div class="vis"><div class="br">
-          <div class="br-owner"><b>Owner view</b><small>all branches</small></div>
-          <svg class="br-lines" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><g stroke="#C4962F" stroke-width="1.4" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"><line x1="150" y1="0" x2="50" y2="30" vector-effect="non-scaling-stroke"/><line x1="150" y1="0" x2="150" y2="30" vector-effect="non-scaling-stroke"/><line x1="150" y1="0" x2="250" y2="30" vector-effect="non-scaling-stroke"/></g></svg>
-          <div class="br-row">
-            <div><b>Branch 1</b><i><s style="width:62%"></s><s class="y" style="width:24%"></s></i></div>
-            <div><b>Branch 2</b><i><s style="width:72%"></s><s class="y" style="width:14%"></s></i></div>
-            <div><b>Branch 3</b><i><s style="width:50%"></s><s class="y" style="width:34%"></s></i></div>
-          </div>
-        </div></div>
-        <span class="tag">BRANCHES</span><h3>Every branch on one screen</h3><p>Stock, expiry, orders and WhatsApp chats of each branch side by side — switch between them in one tap.</p>
+      </a><a class="feat" href="features.html#profit">
+        <div class="vis gx"><div class="g-top"><b class="g-num">≈ 32,000<small> EGP</small></b><span class="g-line">net profit in November, after your costs</span></div><div class="sp-t">Gross profit 78,000 EGP · sales 365,000 EGP</div><div class="sp-bar"><i class="c-grey" style="width:59.0%"></i><i class="c-gold" style="width:41.0%"></i></div><div class="g-key"><span><i class="c-grey"></i>Your costs <b>46,000</b></span><span><i class="c-gold"></i>Net profit <b>32,000</b></span></div><div class="g-cap">Demo pharmacy · November</div></div>
+        <span class="tag">PROFIT</span><h3>Where the money goes</h3><p>Your net profit after expenses, the items that sell a lot at a thin margin, and the supplier giving you less discount than others.</p>
+      </a><a class="feat" href="features.html#performance">
+        <div class="vis gx"><div class="g-line g-lead">Sales down 3.2% vs the week before. <b>Why: fewer invoices.</b></div><div class="prs"><div class="pr"><div class="pr-t"><span>Net sales</span><b>Down 3.2%</b></div><div class="pr-b"><span><i class="c-gold" style="width:97%"></i></span><em>89,666 EGP</em></div><div class="pr-b"><span><i class="c-grey" style="width:100%"></i></span><em>92,642 EGP</em></div></div><div class="pr"><div class="pr-t"><span>Invoices</span><b>Down 9.1%</b></div><div class="pr-b"><span><i class="c-gold" style="width:91%"></i></span><em>788</em></div><div class="pr-b"><span><i class="c-grey" style="width:100%"></i></span><em>867</em></div></div><div class="pr"><div class="pr-t"><span>Average invoice</span><b>Up 6.5%</b></div><div class="pr-b"><span><i class="c-gold" style="width:100%"></i></span><em>114 EGP</em></div><div class="pr-b"><span><i class="c-grey" style="width:94%"></i></span><em>107 EGP</em></div></div></div><div class="g-key"><span><i class="c-gold"></i>This week · 26 Nov – 2 Dec</span><span><i class="c-grey"></i>The week before</span></div><div class="g-cap">Demo pharmacy · this week</div></div>
+        <span class="tag">PERFORMANCE</span><h3>This week against the week before</h3><p>Day, week or month against the one before — sales, invoices, average invoice and profit, with the reason sales moved.</p>
+      </a><a class="feat" href="features.html#suppliers">
+        <div class="vis gx"><div class="g-top"><b class="g-num">105<small> items</small></b><span class="g-line">from one supplier have a higher discount at another</span></div><div class="dbs"><div class="db"><div class="db-t"><span>Augmentin 1gm</span><b>+4%</b></div>
+            <div class="db-line"><i class="db-span" style="left:47.1%;width:23.5%"></i><i class="db-a" style="left:47.1%"><em>23%</em></i><i class="db-b" style="left:70.6%"><em>27%</em></i></div></div><div class="db"><div class="db-t"><span>Night Calm 3mg</span><b>+5%</b></div>
+            <div class="db-line"><i class="db-span" style="left:52.9%;width:29.4%"></i><i class="db-a" style="left:52.9%"><em>24%</em></i><i class="db-b" style="left:82.4%"><em>29%</em></i></div></div><div class="db"><div class="db-t"><span>Prontogest 400</span><b>+4%</b></div>
+            <div class="db-line"><i class="db-span" style="left:29.4%;width:23.5%"></i><i class="db-a" style="left:29.4%"><em>20%</em></i><i class="db-b" style="left:52.9%"><em>24%</em></i></div></div></div><div class="g-key"><span><i class="c-grey"></i>Discount from your supplier</span><span><i class="c-gold"></i>Best discount at another</span></div><div class="g-cap">Demo pharmacy · last 6 months of invoices</div></div>
+        <span class="tag">SUPPLIER COMPARISON</span><h3>Who to order from</h3><p>From your own invoices: items with a better discount at another supplier, with both discounts and the gap.</p>
       </a>
     </div>
-    <a class="more" href="features.html"><span class="new">See every feature</span></a>
+    <a class="more" href="features.html">See every feature</a>
   </section>
 
   <section class="sec" id="faq">
@@ -214,7 +164,7 @@
       <details><summary>How does setup work?</summary><p>A one-time setup on the pharmacy computer. Nothing changes in your system.</p></details>
       <details><summary>How much does it cost?</summary><p>Message us on WhatsApp and we'll tell you the price for your pharmacy.</p></details>
     </div>
-    <a class="more" href="faq.html"><span class="new">All questions</span></a>
+    <a class="more" href="faq.html">All questions</a>
   </section>
 
   <section class="final">
@@ -238,6 +188,6 @@
   <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
   <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg><use href="#waIcon"/></svg></a>
 </div>
-<script src="site.js?v=20261202a"></script>
+<script src="site.js?v=20261203a"></script>
 </body>
 </html>

@@ -39,6 +39,6 @@
         }
       });
     }, { rootMargin: '-40% 0px -55% 0px' });
-    document.querySelectorAll('.fx[id]').forEach(function (s) { seen.observe(s); });
+    document.querySelectorAll('.fx[id], .ml[id]').forEach(function (s) { seen.observe(s); });
   }
 })();
