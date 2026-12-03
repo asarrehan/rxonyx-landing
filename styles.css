@@ -226,6 +226,9 @@ a.feat:hover{border-color:rgba(232,199,102,.35)}
 .final h2 span{display:block;color:var(--gold)}
 .final p{margin:14px auto 0;max-width:620px;color:var(--ink2);font-size:17px}
 .final .cta{justify-content:center}
+.final .mail{margin-top:18px;font-size:15px;color:var(--ink3)}
+.final .mail a{color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+.final .mail a:hover{color:#fff}
 
 /* ── footer ── */
 footer{border-top:1px solid var(--line)}
