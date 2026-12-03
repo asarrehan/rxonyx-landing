@@ -18,8 +18,8 @@
   // phone bottom bar: shows once the page's first buttons scroll away
   var bar = document.querySelector('.mbar'), cta = document.querySelector('.cta');
   if (bar && cta) {
-    if (!io) bar.classList.add('show');
-    else new IntersectionObserver(function (e) { bar.classList.toggle('show', !e[0].isIntersecting); }).observe(cta);
+    if (!io) { bar.classList.add('show'); document.body.classList.add('bar-on'); }
+    else new IntersectionObserver(function (e) { bar.classList.toggle('show', !e[0].isIntersecting); document.body.classList.toggle('bar-on', !e[0].isIntersecting); }).observe(cta);
   }
 
   // features index: the feature on screen is marked
