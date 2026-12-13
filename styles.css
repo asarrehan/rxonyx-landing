@@ -17,7 +17,7 @@ svg{display:block}
 /* ── header ── */
 header{position:sticky;top:0;z-index:30;background:rgba(10,10,15,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 header.sc{border-bottom-color:var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+header .wrap:not(.menu-panel){display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
 .logo svg{height:28px;width:auto}
 nav.main-nav{display:flex;gap:28px;font-size:14.5px;font-weight:600;color:var(--ink2)}
 nav.main-nav a:hover,nav.main-nav a[aria-current=page]{color:#fff}
@@ -27,7 +27,7 @@ nav.main-nav a[aria-current=page]{box-shadow:inset 0 -2px 0 var(--gold);padding-
 .ghost:hover{color:#fff;border-color:rgba(255,255,255,.22)}
 .ghost svg{width:18px;height:18px}
 .menu-btn{display:none;font:600 15px/1 'Plus Jakarta Sans',system-ui,sans-serif;color:#fff;background:none;border:1px solid var(--line2);border-radius:10px;padding:10px 13px;cursor:pointer}
-.menu-panel{border-top:1px solid var(--line);padding:8px 0 16px}
+header .menu-panel{border-top:1px solid var(--line);padding-top:8px;padding-bottom:16px}
 .menu-panel a{display:block;padding:12px 0;font-size:17px;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--line)}
 .menu-panel a[aria-current=page]{color:#fff}
 
@@ -313,7 +313,7 @@ footer a svg{width:16px;height:16px}
 }
 @media (max-width:600px){
   .wrap{padding:0 16px}
-  header .wrap{height:62px;gap:10px}
+  header .wrap:not(.menu-panel){height:62px;gap:10px}
   .logo svg{height:23px}
   h1{font-size:8.6vw}
   .page-h h1{font-size:9.4vw}
