@@ -1,4 +1,4 @@
-/* The new look (22/12/2026, trial), loaded after styles.css on every page.
+/* The look of 22/12/2026, loaded after styles.css on every page.
    Two rules: every number is drawn as the thing it counts, and gold means "needs you now". */
 .look{--goldgrad:#EBC96A;--indigo:#3D4B8C;background:#0A0A0F}
 .look h1 i,.look h2 i{margin-left:-.05em}
