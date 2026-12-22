@@ -6,12 +6,17 @@
 
   // phone menu
   var btn = document.querySelector('.menu-btn'), panel = document.getElementById('menu');
-  if (btn && panel) btn.addEventListener('click', function () {
-    var open = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!open));
-    btn.textContent = open ? 'Menu' : 'Close';
-    panel.hidden = open;
-  });
+  function setMenu(open) {
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Close' : 'Menu';
+    panel.hidden = !open;
+  }
+  if (btn && panel) {
+    var from = 0;
+    btn.addEventListener('click', function () { setMenu(panel.hidden); from = scrollY; });
+    addEventListener('scroll', function () { if (!panel.hidden && Math.abs(scrollY - from) > 40) setMenu(false); }, { passive: true });
+    addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { setMenu(false); btn.focus(); } });
+  }
 
   var io = 'IntersectionObserver' in window;
 
