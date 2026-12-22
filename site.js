@@ -1,5 +1,5 @@
 /* RxOnyx site (2/12/2026): plain JS, no libraries. Header line on scroll, the phone menu,
-   the phone's bottom bar, and the features index following the page. */
+   the phone's bottom bar, and the features bar following the page. */
 (function () {
   var hd = document.querySelector('header');
   addEventListener('scroll', function () { hd.classList.toggle('sc', scrollY > 8); }, { passive: true });
@@ -15,30 +15,33 @@
 
   var io = 'IntersectionObserver' in window;
 
-  // phone bottom bar: shows once the page's first buttons scroll away
-  var bar = document.querySelector('.mbar'), cta = document.querySelector('.cta');
-  if (bar && cta) {
-    if (!io) { bar.classList.add('show'); document.body.classList.add('bar-on'); }
-    else new IntersectionObserver(function (e) { bar.classList.toggle('show', !e[0].isIntersecting); document.body.classList.toggle('bar-on', !e[0].isIntersecting); }).observe(cta);
+  // phone bottom bar: shows only while none of the page's own "Try RxOnyx" buttons is on screen
+  var bar = document.querySelector('.mbar'), ctas = document.querySelectorAll('.cta'), on = [];
+  function setBar() { bar.classList.toggle('show', !on.length); document.body.classList.toggle('bar-on', !on.length); }
+  if (bar) {
+    if (!io || !ctas.length) setBar();
+    else {
+      var see = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { on = on.filter(function (x) { return x !== e.target; }); if (e.isIntersecting) on.push(e.target); });
+        setBar();
+      });
+      ctas.forEach(function (c) { see.observe(c); });
+    }
   }
 
-  // features index: the feature on screen is marked
-  var links = document.querySelectorAll('.cat-ix a');
+  // features page: the part on screen is marked in the bar
+  var links = document.querySelectorAll('.ix a');
   if (links.length && io) {
-    var byId = {};
-    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
     var seen = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        links.forEach(function (a) { a.classList.remove('on'); });
-        var a = byId[e.target.id];
-        if (a) {
-          a.classList.add('on');
-          var ix = a.parentNode;
-          if (ix.scrollWidth > ix.clientWidth) ix.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
-        }
+        links.forEach(function (a) {
+          if (a.getAttribute('href').slice(1) !== e.target.id) return;
+          a.classList.toggle('on', e.isIntersecting);
+          var box = a.parentNode;
+          if (e.isIntersecting && box.scrollWidth > box.clientWidth) box.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+        });
       });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    document.querySelectorAll('.fx[id], .ml[id]').forEach(function (s) { seen.observe(s); });
+    }, { rootMargin: '-40% 0px -59% 0px' });
+    document.querySelectorAll('.ch[id]').forEach(function (s) { seen.observe(s); });
   }
 })();

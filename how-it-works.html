@@ -22,8 +22,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261213">
+<link rel="stylesheet" href="look.css?v=20261222">
 </head>
-<body>
+<body class="look">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="wmDark" viewBox="0 0 4360 1060">
       <g transform="translate(60,860) scale(1,-1)">
@@ -66,6 +67,8 @@
 </symbol>
 <symbol id="waIcon" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M17.3 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></symbol>
 <symbol id="arrow" viewBox="0 0 12 10"><path d="M1 5h9M6.5 1.5L10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="msg" viewBox="0 0 40 36"><path fill="currentColor" d="M7 1h26a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6H17l-9 7.5V28H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6z"/></symbol>
+<symbol id="pack" viewBox="0 0 40 52"><path fill="#AEB6C8" d="M34 7l6-5v43l-6 7z"/><path fill="#fff" d="M0 7h34v45H0z"/><path fill="#DDE1EA" d="M0 7l6-5h34l-6 5z"/><path fill="#3D4B8C" d="M0 31h34v12H0z"/><path fill="#14141B" d="M5 14h18v3.2H5zM5 20h11v2.4H5z"/></symbol>
 </defs></svg>
 <header><div class="wrap">
   <a class="logo" href="index.html" aria-label="RxOnyx home"><svg viewBox="0 0 4360 1060" width="115" height="28"><use href="#wmDark"/></svg></a>
@@ -80,62 +83,28 @@
 </header>
 
 <main>
-<div class="wrap">
-  <div class="page-h">
-    <h1>Your system records<i>.</i> <span style="color:var(--gold)">RxOnyx grows<i>.</i></span></h1>
-    <p class="sub"><b>Read-only. Nothing to switch, nothing to type.</b> RxOnyx connects to the pharmacy system you already use and turns its data into daily actions — on your computer, your phone and WhatsApp.</p>
+<div class="wrap page"><h1><span class="ln">Your system records<i>.</i></span> <span class="ln">RxOnyx grows<i>.</i></span></h1><p class="sub"><b>Read-only. Nothing to switch, nothing to type.</b> RxOnyx connects to the pharmacy system you already use and turns its data into daily actions — on your computer, your phone and WhatsApp.</p>
+  <div class="flow">
+    <div class="src"><h2>Your pharmacy system</h2><ul><li>Sales</li><li>Purchases</li><li>Stock</li><li>Expiry dates</li><li>Patients</li><li>Suppliers</li></ul></div>
+    <div class="way"><span>Read-only</span></div>
+    <div class="eng"><svg viewBox="0 0 340 360" aria-hidden="true"><use href="#gem" width="340" height="360"/></svg><h2>RxOnyx engine</h2><p>Sales speed of every item<br>Expiry<br>Seasons<br>Patient patterns</p></div>
+    <div class="way"></div>
+    <ul class="outs"><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 40 36"><use href="#msg"/></svg></span><div><b>WhatsApp</b><small>Messages in one place</small></div></li><li><span class="ic" aria-hidden="true"><u></u></span><div><b>Refill reminders</b><small>Due within 4 days</small></div></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 40 52"><use href="#pack"/></svg><svg viewBox="0 0 40 52"><use href="#pack"/></svg><svg viewBox="0 0 40 52"><use href="#pack"/></svg></span><div><b>Season order</b><small>Before the peak</small></div></li><li><span class="ic" aria-hidden="true"><svg viewBox="0 0 40 52"><use href="#pack"/></svg></span><div><b>Smart order</b><small>Any period, by supplier</small></div></li></ul>
   </div>
-  <div class="engine"><svg viewBox="0 0 224 192" role="img" aria-label="Your pharmacy system, read-only, into the RxOnyx engine, out to WhatsApp, refill reminders, season order and smart order">
-      <defs>
-        <marker id="arr" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#E8C766"/></marker>
-        <linearGradient id="nodeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23232F"/><stop offset="1" stop-color="#1A1A23"/></linearGradient>
-      </defs>
-      <rect x="3" y="44" width="49" height="104" rx="4" fill="url(#nodeG)" stroke="#34343F" stroke-width=".35"/>
-      <g transform="translate(17,56) scale(1.5)" fill="none" stroke="#9AA4C8" stroke-width=".6"><ellipse cx="7" cy="2.4" rx="7" ry="2.4"/><path d="M0 2.4V12c0 1.3 3.1 2.4 7 2.4s7-1.1 7-2.4V2.4"/><path d="M0 7.2c0 1.3 3.1 2.4 7 2.4s7-1.1 7-2.4"/></g>
-      <text x="27.5" y="94" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="5.4" fill="#fff">Your pharmacy</text>
-      <text x="27.5" y="100.5" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="5.4" fill="#fff">system</text>
-      <g font-family="Plus Jakarta Sans" font-size="3.8" fill="#9AA1AC" text-anchor="middle"><text x="27.5" y="111">Sales · Purchases</text><text x="27.5" y="117">Stock · Expiry dates</text><text x="27.5" y="123">Patients · Suppliers</text></g>
-      <line x1="55" y1="96" x2="70" y2="96" stroke="#E8C766" stroke-width=".7" stroke-dasharray="1.6 1.2" marker-end="url(#arr)"/>
-      <text x="62.4" y="91.5" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="700" font-size="2.8" fill="#E8C766">READ-ONLY</text>
-      <circle cx="112" cy="96" r="40" fill="#16161E" stroke="#E8C766" stroke-opacity=".3" stroke-width=".4"/>
-      <circle cx="112" cy="96" r="49" fill="none" stroke="#E8C766" stroke-opacity=".12" stroke-width=".35" stroke-dasharray="1 1.6"/>
-      <use href="#gem" x="92" y="66" width="40" height="42"/>
-      <text x="112" y="120" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="6" fill="#fff">RxOnyx engine</text>
-      <g font-family="Plus Jakarta Sans" font-weight="600" font-size="3.6" fill="#E9EBF0">
-        <rect x="84" y="16" width="56" height="8.4" rx="4.2" fill="#262633" stroke="#3A3A48" stroke-width=".3"/><text x="112" y="21.6" text-anchor="middle">Sales speed of every item</text>
-        <rect x="80" y="168" width="64" height="8.4" rx="4.2" fill="#262633" stroke="#3A3A48" stroke-width=".3"/><text x="112" y="173.6" text-anchor="middle">Expiry · Seasons · Patient patterns</text>
-      </g>
-      <line x1="112" y1="24.4" x2="112" y2="47" stroke="#3A3A48" stroke-width=".35"/><line x1="112" y1="145" x2="112" y2="168" stroke="#3A3A48" stroke-width=".35"/>
-      <g stroke="#E8C766" stroke-width=".55" fill="none" marker-end="url(#arr)"><path d="M153 96 C160 96 158 36 165 36"/><path d="M153 96 C160 96 158 76 165 76"/><path d="M153 96 C160 96 158 116 165 116"/><path d="M153 96 C160 96 158 156 165 156"/></g>
-      <rect x="166" y="22" width="56.5" height="28" rx="4" fill="url(#nodeG)" stroke="#34343F" stroke-width=".35"/><text x="181" y="35.4" font-family="Plus Jakarta Sans" font-weight="800" font-size="5" fill="#fff">WhatsApp</text><text x="181" y="42" font-family="Plus Jakarta Sans" font-weight="500" font-size="3.6" fill="#9AA1AC">Messages in one place</text>
-      <rect x="166" y="62" width="56.5" height="28" rx="4" fill="url(#nodeG)" stroke="#34343F" stroke-width=".35"/><text x="181" y="75.4" font-family="Plus Jakarta Sans" font-weight="800" font-size="5" fill="#fff">Refill reminders</text><text x="181" y="82" font-family="Plus Jakarta Sans" font-weight="500" font-size="3.6" fill="#9AA1AC">Due within 4 days</text>
-      <rect x="166" y="102" width="56.5" height="28" rx="4" fill="url(#nodeG)" stroke="#34343F" stroke-width=".35"/><text x="181" y="115.4" font-family="Plus Jakarta Sans" font-weight="800" font-size="5" fill="#fff">Season order</text><text x="181" y="122" font-family="Plus Jakarta Sans" font-weight="500" font-size="3.6" fill="#9AA1AC">Before the peak</text>
-      <rect x="166" y="142" width="56.5" height="28" rx="4" fill="url(#nodeG)" stroke="#34343F" stroke-width=".35"/><text x="181" y="155.4" font-family="Plus Jakarta Sans" font-weight="800" font-size="5" fill="#fff">Smart order</text><text x="181" y="162" font-family="Plus Jakarta Sans" font-weight="500" font-size="3.6" fill="#9AA1AC">Any period, by supplier</text>
-      <g fill="none" stroke="#E8C766" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(169,31.6) scale(1.4)"><path d="M3 .2a2.8 2.8 0 0 0-2.4 4.2L.2 6l1.7-.4A2.8 2.8 0 1 0 3 .2z"/></g><g transform="translate(169,71.6) scale(1.4)"><path d="M3 5.8S.2 4.2.2 2.2A1.5 1.5 0 0 1 3 1.3a1.5 1.5 0 0 1 2.8.9C5.8 4.2 3 5.8 3 5.8z"/></g><g transform="translate(169,111.6) scale(1.4)"><rect x=".2" y=".8" width="5.6" height="5" rx=".8"/><path d="M.2 2.4h5.6M1.8 0v1.4M4.2 0v1.4"/></g><g transform="translate(169,151.6) scale(1.4)"><path d="M0 .4h1.2l1 4h3.6l.8-2.8H1.6"/><circle cx="2.6" cy="5.8" r=".5"/><circle cx="5.2" cy="5.8" r=".5"/></g></g>
-    </svg>
-    <div class="eng-m">
-      <div class="em-box"><b>Your pharmacy system</b><small>Sales · Purchases · Stock · Expiry dates · Patients · Suppliers</small></div>
-      <div class="em-arrow">Read-only</div>
-      <div class="em-box em-core"><svg viewBox="0 0 340 360" aria-hidden="true"><use href="#gem" width="340" height="360"/></svg><b>RxOnyx engine</b><small>Sales speed of every item · Expiry · Seasons · Patient patterns</small></div>
-      <div class="em-out"><div><b>WhatsApp</b><small>Messages in one place</small></div><div><b>Refill reminders</b><small>Due within 4 days</small></div><div><b>Season order</b><small>Before the peak</small></div><div><b>Smart order</b><small>Any period, by supplier</small></div></div>
-    </div>
-  </div>
-  <div class="steps">
-    <div class="step"><div class="no">01</div><h3>Connect</h3><p>A one-time setup on the pharmacy computer. Nothing changes in your system.</p></div>
-    <div class="step"><div class="no">02</div><h3>Analyse</h3><p>Every item, every day: how fast it sells, when it expires, who buys it.</p></div>
-    <div class="step"><div class="no">03</div><h3>Act</h3><p>Clear actions in plain words: what to order, who to remind, what to move.</p></div>
-  </div>
-  <section class="final">
-    <svg class="gem" viewBox="0 0 340 360" aria-hidden="true"><use href="#gem" width="340" height="360"/></svg>
-    <h2>Try RxOnyx <span>for 3 days<i>.</i></span></h2>
-    <p>Open the demo pharmacy and walk through every screen. Nothing to install.</p>
-    <div class="cta">
+</div>
+<section class="ch lit"><div class="wrap">
+  <ol class="seq lg"><li><h2>1. Connect</h2><p>A one-time setup on the pharmacy computer. Nothing changes in your system.</p></li><li><h2>2. Analyse</h2><p>Every item, every day: how fast it sells, when it expires, who buys it.</p></li><li><h2>3. Act</h2><p>Clear actions in plain words: what to order, who to remind, what to move.</p></li></ol>
+</div></section>
+<div class="wrap"><section class="end">
+  <div><h2>Try RxOnyx for 3 days<i>.</i></h2>
+  <p>Open the demo pharmacy and walk through every screen. Nothing to install.</p>
+  <div class="cta">
         <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx<svg viewBox="0 0 12 10"><use href="#arrow"/></svg></a>
         <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>WhatsApp us</a>
       </div>
-    <p class="mail">Or email us at <a href="mailto:rxonyx80@gmail.com">rxonyx80@gmail.com</a></p>
-  </section>
-</div>
+  <p class="mail">Or email us at <a href="mailto:rxonyx80@gmail.com">rxonyx80@gmail.com</a></p></div>
+  <div class="foil" aria-hidden="true"><i></i><i></i><i></i></div>
+</section></div>
 </main>
 
 <footer><div class="wrap">
@@ -147,6 +116,6 @@
   <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
   <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg><use href="#waIcon"/></svg></a>
 </div>
-<script src="site.js?v=20261203b"></script>
+<script src="site.js?v=20261222"></script>
 </body>
 </html>

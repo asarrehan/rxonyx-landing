@@ -22,8 +22,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261213">
+<link rel="stylesheet" href="look.css?v=20261222">
 </head>
-<body>
+<body class="look">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="wmDark" viewBox="0 0 4360 1060">
       <g transform="translate(60,860) scale(1,-1)">
@@ -66,6 +67,8 @@
 </symbol>
 <symbol id="waIcon" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" d="M17.3 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.8-3.3c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.5-.3z"/></symbol>
 <symbol id="arrow" viewBox="0 0 12 10"><path d="M1 5h9M6.5 1.5L10 5l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="msg" viewBox="0 0 40 36"><path fill="currentColor" d="M7 1h26a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6H17l-9 7.5V28H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6z"/></symbol>
+<symbol id="pack" viewBox="0 0 40 52"><path fill="#AEB6C8" d="M34 7l6-5v43l-6 7z"/><path fill="#fff" d="M0 7h34v45H0z"/><path fill="#DDE1EA" d="M0 7l6-5h34l-6 5z"/><path fill="#3D4B8C" d="M0 31h34v12H0z"/><path fill="#14141B" d="M5 14h18v3.2H5zM5 20h11v2.4H5z"/></symbol>
 </defs></svg>
 <header><div class="wrap">
   <a class="logo" href="index.html" aria-label="RxOnyx home"><svg viewBox="0 0 4360 1060" width="115" height="28"><use href="#wmDark"/></svg></a>
@@ -80,10 +83,7 @@
 </header>
 
 <main>
-<div class="wrap">
-  <div class="page-h">
-    <h1>Questions pharmacists ask<i>.</i></h1>
-  </div>
+<section class="ch lit first"><div class="wrap qa"><div><h1>Questions pharmacists ask<i>.</i></h1></div>
   <div class="faq">
     <details open><summary>Does RxOnyx change anything in my pharmacy system?</summary><p>No. It only reads from it. Your pharmacy system and apps stay as they are.</p></details>
     <details><summary>Which pharmacy systems does it work with?</summary><p>It connects to the system on your pharmacy computer. Not connected yet? Upload its stock file as is, and get expiry, ordering and returns.</p></details>
@@ -93,17 +93,17 @@
     <details><summary>Does it work on my phone?</summary><p>Yes. On your computer, your phone and WhatsApp.</p></details>
     <details><summary>How much does it cost?</summary><p>Message us on WhatsApp and we'll tell you the price for your pharmacy.</p></details>
   </div>
-  <section class="final">
-    <svg class="gem" viewBox="0 0 340 360" aria-hidden="true"><use href="#gem" width="340" height="360"/></svg>
-    <h2>Try RxOnyx <span>for 3 days<i>.</i></span></h2>
-    <p>Open the demo pharmacy and walk through every screen. Nothing to install.</p>
-    <div class="cta">
+</div></section>
+<div class="wrap"><section class="end">
+  <div><h2>Try RxOnyx for 3 days<i>.</i></h2>
+  <p>Open the demo pharmacy and walk through every screen. Nothing to install.</p>
+  <div class="cta">
         <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx<svg viewBox="0 0 12 10"><use href="#arrow"/></svg></a>
         <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>WhatsApp us</a>
       </div>
-    <p class="mail">Or email us at <a href="mailto:rxonyx80@gmail.com">rxonyx80@gmail.com</a></p>
-  </section>
-</div>
+  <p class="mail">Or email us at <a href="mailto:rxonyx80@gmail.com">rxonyx80@gmail.com</a></p></div>
+  <div class="foil" aria-hidden="true"><i></i><i></i><i></i></div>
+</section></div>
 </main>
 
 <footer><div class="wrap">
@@ -115,6 +115,6 @@
   <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
   <a class="b-wa" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp us"><svg><use href="#waIcon"/></svg></a>
 </div>
-<script src="site.js?v=20261203b"></script>
+<script src="site.js?v=20261222"></script>
 </body>
 </html>
