@@ -122,6 +122,7 @@ a.it:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-under
 .look h1 .ln i,.look h1>i{font-style:normal}
 .look .page .sub{font-size:20px;line-height:1.5;margin-top:26px;max-width:680px}
 html:has(.ix){scroll-padding-top:150px}
+html:has(.ix) .ch[id]{scroll-margin-top:-22px}
 .ix{position:sticky;top:72px;z-index:10;background:#0A0A0F;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ix .wrap{display:flex;gap:32px;overflow-x:auto;scrollbar-width:none}
 .ix .wrap::-webkit-scrollbar{display:none}
@@ -187,6 +188,7 @@ html:has(.ix){scroll-padding-top:150px}
 }
 @media (max-width:600px){
   html:has(.ix){scroll-padding-top:78px}
+  html:has(.ix) .ch[id]{scroll-margin-top:-16px}
   .look header .b-gold{display:none}
   .look .page{padding-top:36px;padding-bottom:44px}
   .look .page .sub{font-size:17.5px;margin-top:18px}
@@ -267,6 +269,7 @@ html:has(.ix){scroll-padding-top:150px}
 @media (max-height:500px){
   .ix{position:static}
   html:has(.ix){scroll-padding-top:88px}
+  html:has(.ix) .ch[id]{scroll-margin-top:-16px}
 }
 
 /* ---- trial 22/12: real screens, two full-width parts, lighter headings (weight belongs to the numbers) ---- */
