@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261213">
-<link rel="stylesheet" href="look.css?v=20261222t">
+<link rel="stylesheet" href="look.css?v=20261223">
 </head>
 <body class="look">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -70,11 +70,12 @@
 <symbol id="msg" viewBox="0 0 40 36"><path fill="currentColor" d="M7 1h26a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6H17l-9 7.5V28H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6z"/></symbol>
 <symbol id="pack" viewBox="0 0 40 52"><path fill="#AEB6C8" d="M34 7l6-5v43l-6 7z"/><path fill="#fff" d="M0 7h34v45H0z"/><path fill="#DDE1EA" d="M0 7l6-5h34l-6 5z"/><path fill="#3D4B8C" d="M0 31h34v12H0z"/><path fill="#14141B" d="M5 14h18v3.2H5zM5 20h11v2.4H5z"/></symbol>
 </defs></svg>
+<a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
   <a class="logo" href="index.html" aria-label="RxOnyx home"><svg viewBox="0 0 4360 1060" width="115" height="28"><use href="#wmDark"/></svg></a>
   <nav class="main-nav" aria-label="Main"><a href="features.html" aria-current=page>Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a></nav>
   <div class="top-r">
-    <a class="ghost" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a>
+    <a class="ghost" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp +20 104 146 6000"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a>
     <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
@@ -82,7 +83,7 @@
 <div class="wrap menu-panel" id="menu" hidden><a href="index.html">Home</a><a href="features.html" aria-current=page>Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener">WhatsApp us</a></div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <div class="wrap page"><h1>Every feature, in numbers<i>.</i></h1><p class="sub">The numbers below are from the demo pharmacy on 22 Dec 2026. Yours come from your own data.</p></div>
 <nav class="ix" aria-label="Features"><div class="wrap"><a href="#sell">Sell more</a><a href="#essentials">The essentials</a><a href="#your-profit">Know your profit</a><a href="#more">And there's more</a></div></nav>
 
@@ -126,11 +127,11 @@
     </article>
     <article class="big fe" id="performance">
       <div><span class="name">Performance</span><h3>This week against the week before</h3><p>Day, week or month against the one before — sales, invoices, average invoice and profit, with the reason sales moved.</p></div>
-      <div><p class="say">Sales up 11.5% vs the week before. <strong>Why: more invoices and a bigger invoice.</strong></p><p class="cap wk">This week: 15–21 Dec</p><div class="gap four"><small></small><small>Week before</small><small>This week</small><small>Change</small><span>Net sales, EGP</span><s>77,428</s><b>86,329</b><span>Up 11.5%</span><span>Invoices</span><s>770</s><b>804</b><span>Up 4.4%</span><span>Average invoice, EGP</span><s>101</s><b>107</b><span>Up 6.8%</span></div></div>
+      <div><p class="say">Sales up 11.5% vs the week before. <strong>Why: more invoices and a bigger invoice.</strong></p><p class="cap wk">This week: 15–21 Dec</p><div class="gap four"><small></small><small>Week before</small><small>This week</small><small>Change</small><span>Net sales, EGP</span><span class="was">77,428</span><b>86,329</b><span>Up 11.5%</span><span>Invoices</span><span class="was">770</span><b>804</b><span>Up 4.4%</span><span>Average invoice, EGP</span><span class="was">100.6</span><b>107.4</b><span>Up 6.8%</span></div></div>
     </article>
     <article class="big fe" id="suppliers">
       <div><span class="name">Supplier comparison</span><h3>Who to order from</h3><p>From your own invoices: items with a better discount at another supplier, with both discounts and the gap.</p></div>
-      <div><div class="n">109<small> items</small></div><p class="cap">from one of your suppliers have a higher discount at another, last 6 months</p><div class="gap four mt"><small>Item</small><small>Your supplier</small><small>Best other</small><small>Gap</small><span>Antibiotic 1 g</span><s>23%</s><b>27%</b><span>+4 points</span><span>Sleep tablets 3 mg</span><s>24%</s><b>29%</b><span>+5 points</span><span>Hormone 400 mg</span><s>20%</s><b>24%</b><span>+4 points</span></div></div>
+      <div><div class="n">109<small> items</small></div><p class="cap">from one of your suppliers have a higher discount at another, last 6 months</p><div class="gap four mt"><small>Item</small><small>Your supplier</small><small>Best other</small><small>Gap</small><span>Antibiotic 1 g</span><span class="was">23%</span><b>27%</b><span>+4 points</span><span>Sleep tablets 3 mg</span><span class="was">24%</span><b>29%</b><span>+5 points</span><span>Hormone 400 mg</span><span class="was">20%</span><b>24%</b><span>+4 points</span></div></div>
     </article>
 </div></section>
 
@@ -152,7 +153,7 @@
 
 <footer><div class="wrap">
   <span>© 2026 RxOnyx · Egypt</span>
-  <span class="r"><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a><a href="mailto:rxonyx80@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M2 4.5l6 4.5 6-4.5"/></svg>rxonyx80@gmail.com</a><a href="https://app.rxonyx.com/demo">Try the 3-day demo</a></span>
+  <span class="r"><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp +20 104 146 6000"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a><a href="mailto:rxonyx80@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M2 4.5l6 4.5 6-4.5"/></svg>rxonyx80@gmail.com</a><a href="https://app.rxonyx.com/demo">Try the 3-day demo</a></span>
 </div></footer>
 
 <div class="mbar">

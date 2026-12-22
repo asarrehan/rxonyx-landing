@@ -84,7 +84,7 @@ a.it:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-under
 .gap>:nth-child(3n+2){margin-right:-28px;padding-right:28px}
 .gap small{font-size:14.5px;color:var(--ink3);border:0;padding-top:0}
 .gap b{font-size:24px;font-weight:800;letter-spacing:-.02em;color:#fff}
-.gap s{text-decoration:none;font-size:19px;font-weight:700;color:var(--ink3)}
+.gap .was{text-decoration:none;font-size:19px;font-weight:700;color:var(--ink3)}
 .line{margin-top:64px;padding-top:48px;border-top:1px solid var(--line2);align-items:start}
 .line p{font-size:18px;line-height:1.55;color:var(--ink2);max-width:600px}
 
@@ -197,7 +197,7 @@ html:has(.ix){scroll-padding-top:150px}
   .look .gap.four{font-size:15px}
   .look .gap.four>*{padding-left:12px}
   .look .gap.four b{font-size:18px}
-  .look .gap.four s{font-size:16px}
+  .look .gap.four .was{font-size:16px}
   .gap.four small{font-size:14px;white-space:normal;text-align:right}
   .look .gap.four>small:nth-child(4n+1){text-align:left}
   .ask{font-size:15.5px}
@@ -255,7 +255,7 @@ html:has(.ix){scroll-padding-top:150px}
   .look .gap.four{font-size:14px}
   .look .gap.four>*{padding-left:7px}
   .look .gap.four b{font-size:15.5px}
-  .look .gap.four s{font-size:14px}
+  .look .gap.four .was{font-size:14px}
   .ask .qs svg{width:12px}
   .ask{font-size:14.5px}
 }
@@ -292,11 +292,13 @@ html:has(.ix){scroll-padding-top:150px}
 .open-s figcaption b{grid-row:auto;font-size:68px}
 .open-s figcaption span{margin-top:10px;font-size:17px;align-self:start}
 
-.mo{position:relative;display:block;overflow:hidden;overflow:clip;color:inherit}
+.mo{position:relative;display:block;overflow:hidden;overflow:clip}
+.mo h2 a{display:block;width:fit-content;color:inherit}
+.mo h2 a::after{content:'';position:absolute;inset:0;z-index:2}
 .mo .name{font-size:17px;font-weight:600;color:var(--ink3)}
 .look .mo h2{margin-top:10px;font-size:clamp(38px,5vw,72px);line-height:1.05;letter-spacing:-.038em;word-spacing:.07em}
 .mo .cap{margin-top:0}
-a.mo:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:9px;text-decoration-color:#C4962F}
+.mo:hover h2 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:9px;text-decoration-color:#C4962F}
 .exp{color:#14141B;background:#E9ECF1 url(img/bg-foil.webp) 50% 50%/cover no-repeat;display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:56px;align-items:center;padding:120px 0 120px max(28px,calc((100vw - 1312px)/2))}
 .exp .dev{width:max(1120px,calc(100% + 40px));box-shadow:0 70px 100px -40px rgba(24,30,56,.75),0 24px 44px -24px rgba(24,30,56,.5),inset 0 0 0 1px rgba(255,255,255,.7)}
 .val{margin:44px 0 22px}
@@ -307,8 +309,8 @@ a.mo:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-under
 .ord{background:radial-gradient(70% 58% at 78% 12%,#2A3673 0%,rgba(42,54,115,0) 100%),linear-gradient(180deg,#151B3C 0%,#0E1229 52%,#0A0A0F 100%);padding:120px max(28px,calc((100vw - 1312px)/2)) 104px}
 .look .ord h2{max-width:none}
 .ord h2 .ln{display:block}
-.ord .mo-t{position:relative}
-.ord .mo-t::after{content:'';position:absolute;right:28px;bottom:-66px;width:min(520px,38vw);aspect-ratio:1040/388;background:url(img/packs.webp) 50% 100%/contain no-repeat}
+.ord .mo-t{display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
+.scene{display:block;flex:none;width:min(380px,30vw);height:auto;margin:-76px 5% -86px 0}
 /* a close-up of the list itself: no frame, no menu */
 .shot{position:relative;margin-top:60px;border-radius:24px;overflow:hidden;background:#15161D;box-shadow:0 60px 110px -40px #000,0 -1px 0 rgba(255,255,255,.28),0 0 0 1px rgba(255,255,255,.13)}
 .shot img{display:block;width:100%;height:auto}
@@ -325,6 +327,7 @@ a.mo:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-under
 
 @media (max-width:1180px){
   .exp{grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:36px}
+  .exp .dev{width:900px}
   .open-s{grid-template-columns:minmax(0,1fr) 220px}
   .open-s figcaption{margin-left:40px}
   .mo-b{grid-template-columns:auto 1fr}
@@ -365,10 +368,14 @@ a.mo:hover h2{text-decoration:underline;text-decoration-thickness:2px;text-under
   .val dt{font-size:16px}
   .val small{font-size:.55em}
   .shot{margin:34px -16px 0 0;border-radius:20px 0 0 20px}
-  .ord .mo-t::after{right:-16px;bottom:-40px;width:148px;aspect-ratio:auto;height:172px;background-size:316px auto;background-position:0 100%}
+  .scene{display:none}
+  .exp .dev{margin-right:-16px;padding-right:0;border-radius:26px 0 0 26px}
+  .exp .dev img{border-radius:20px 0 0 20px}
+  .look h1 span{white-space:normal}
   .mo-b{grid-template-columns:1fr;gap:8px;margin-top:36px}
   .mo-b .cap + .cap{grid-column:auto}
 }
-@media (min-width:375px) and (max-width:600px){.look .ord h2{max-width:calc(100% - 134px)}}
-@media (max-width:374px){.ord .mo-t::after{display:none}}
-@media (min-width:601px) and (max-width:767px){.ord .mo-t::after{width:20vw}}
+.skip{position:absolute;left:16px;top:-80px;z-index:60;padding:12px 18px;border-radius:10px;background:#fff;color:#14141B;font-weight:600}
+.skip:focus{top:12px}
+main:focus{outline:none}
+@media (max-width:600px){.look .gap.four>*{white-space:normal}}

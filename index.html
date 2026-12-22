@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261213">
-<link rel="stylesheet" href="look.css?v=20261222t">
+<link rel="stylesheet" href="look.css?v=20261223">
 </head>
 <body class="look wide">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -70,11 +70,12 @@
 <symbol id="msg" viewBox="0 0 40 36"><path fill="currentColor" d="M7 1h26a6 6 0 0 1 6 6v15a6 6 0 0 1-6 6H17l-9 7.5V28H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6z"/></symbol>
 <symbol id="pack" viewBox="0 0 40 52"><path fill="#AEB6C8" d="M34 7l6-5v43l-6 7z"/><path fill="#fff" d="M0 7h34v45H0z"/><path fill="#DDE1EA" d="M0 7l6-5h34l-6 5z"/><path fill="#3D4B8C" d="M0 31h34v12H0z"/><path fill="#14141B" d="M5 14h18v3.2H5zM5 20h11v2.4H5z"/></symbol>
 </defs></svg>
+<a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
   <a class="logo" href="index.html" aria-label="RxOnyx home"><svg viewBox="0 0 4360 1060" width="115" height="28"><use href="#wmDark"/></svg></a>
   <nav class="main-nav" aria-label="Main"><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a></nav>
   <div class="top-r">
-    <a class="ghost" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a>
+    <a class="ghost" href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp +20 104 146 6000"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a>
     <a class="b-gold" href="https://app.rxonyx.com/demo">Try RxOnyx</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
@@ -82,7 +83,7 @@
 <div class="wrap menu-panel" id="menu" hidden><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener">WhatsApp us</a></div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="open">
   <div class="open-t">
     <h1><span>Sell more<i>.</i></span><span>Keep every patient<i>.</i></span><span>Own every season<i>.</i></span></h1>
@@ -96,7 +97,7 @@
     </div>
   </div>
   <div class="open-s">
-    <div class="dev"><picture><source media="(max-width:600px)" srcset="img/home-phone.webp" width="1032" height="1176"><img src="img/home-1200.webp" srcset="img/home-1200.webp 1200w, img/home-2400.webp 2400w" sizes="(max-width:1360px) 78vw, 1060px" width="1200" height="760" fetchpriority="high" alt="The RxOnyx home screen in the demo pharmacy: expected net profit this month, the order that is ready, and the stock that will expire before it sells"></picture></div>
+    <div class="dev"><picture><source media="(max-width:600px)" srcset="img/home-phone.webp" width="1056" height="1029"><source media="(max-width:980px)" srcset="img/home-tab.webp" width="1440" height="1384"><img src="img/home-1200.webp" srcset="img/home-1200.webp 1200w, img/home-2400.webp 2400w" sizes="(max-width:1360px) 78vw, 1060px" width="1200" height="760" fetchpriority="high" alt="The RxOnyx home screen in the demo pharmacy: expected net profit for December, with sales, gross profit and costs"></picture></div>
     <figure class="strip">
       <div class="foil" role="img" aria-label="A 30-tablet strip with 4 tablets left"><i class="x" style="--n:0"></i><i class="x" style="--n:1"></i><i class="x" style="--n:2"></i><i class="x" style="--n:3"></i><i class="x" style="--n:4"></i><i class="x" style="--n:5"></i><i class="x" style="--n:6"></i><i class="x" style="--n:7"></i><i class="x" style="--n:8"></i><i class="x" style="--n:9"></i><i class="x" style="--n:10"></i><i class="x" style="--n:11"></i><i class="x" style="--n:12"></i><i class="x" style="--n:13"></i><i class="x" style="--n:14"></i><i class="x" style="--n:15"></i><i class="x" style="--n:16"></i><i class="x" style="--n:17"></i><i class="x" style="--n:18"></i><i class="x" style="--n:19"></i><i class="x" style="--n:20"></i><i class="x" style="--n:21"></i><i class="x" style="--n:22"></i><i class="x" style="--n:23"></i><i class="x" style="--n:24"></i><i class="x" style="--n:25"></i><i></i><i></i><i></i><i></i></div>
       <figcaption><b>37</b><span>patients due for their refill within&nbsp;4&nbsp;days</span><small>The demo pharmacy, 22 Dec 2026</small></figcaption>
@@ -104,24 +105,25 @@
   </div>
 </section>
 
-<a class="mo exp lit" id="returns" href="features.html#returns">
+<section class="mo exp lit" id="returns">
   <div class="mo-t">
     <span class="name">Returns &amp; expiry</span>
-    <h2>Sorted by time left<i>.</i></h2>
+    <h2><a href="features.html#returns">Sorted by time left<i>.</i></a></h2>
     <dl class="val"><div><dt>Already expired</dt><dd>36,384<small> EGP</small></dd></div><div><dt>Under 6 months left</dt><dd>55,947<small> EGP</small></dd></div><div><dt>Expires in 6–12 months</dt><dd>65,628<small> EGP</small></dd></div></dl>
     <p class="cap">Values at selling price</p>
   </div>
-  <div class="dev"><picture><source media="(max-width:600px)" srcset="img/returns-phone.webp" width="1032" height="2241"><img src="img/returns-1200.webp" srcset="img/returns-1200.webp 1200w, img/returns-2400.webp 2400w" sizes="(max-width:1360px) 92vw, 1200px" width="1200" height="760" loading="lazy" alt="The returns screen in the demo pharmacy: 65,628 EGP of stock expires in 6 to 12 months, with the item list under it"></picture></div>
-</a>
+  <div class="dev"><picture><source media="(max-width:600px)" srcset="img/returns-phone.webp" width="1011" height="1491"><source media="(max-width:980px)" srcset="img/returns-tab.webp" width="1440" height="910"><source media="(max-width:1180px)" srcset="img/returns-mid.webp" width="1906" height="1520"><img src="img/returns-1200.webp" srcset="img/returns-1200.webp 1200w, img/returns-2400.webp 2400w" sizes="max(1100px, calc(50vw + 190px))" width="1200" height="760" loading="lazy" alt="The returns screen in the demo pharmacy: each item with its value and the months left before it expires"></picture></div>
+</section>
 
-<a class="mo ord" id="order" href="features.html#smart-order">
+<section class="mo ord" id="order">
   <div class="mo-t">
-    <span class="name">Smart order</span>
-    <h2><span class="ln">Any period<i>.</i></span> <span class="ln">A reason for every line<i>.</i></span></h2>
+    <div><span class="name">Smart order</span>
+    <h2><a href="features.html#smart-order"><span class="ln">Any period<i>.</i></span> <span class="ln">A reason for every line<i>.</i></span></a></h2></div>
+    <img class="scene" src="img/order-packs.webp" width="760" height="657" loading="lazy" alt="">
   </div>
-  <div class="shot"><picture><source media="(max-width:600px)" srcset="img/order-phone.webp" width="990" height="1092"><img src="img/order-1400.webp" srcset="img/order-1400.webp 1400w, img/order-2460.webp 2460w" sizes="(max-width:1368px) 94vw, 1312px" width="1400" height="734" loading="lazy" alt="The order list in the demo pharmacy: every item with its quantity, how fast it sells, how long the stock lasts and its value"></picture></div>
+  <div class="shot"><picture><source media="(max-width:600px)" srcset="img/order-phone.webp" width="1011" height="984"><img src="img/order-1400.webp" srcset="img/order-1400.webp 1400w, img/order-2460.webp 2460w" sizes="(max-width:1368px) 94vw, 1312px" width="1400" height="560" loading="lazy" alt="The order list in the demo pharmacy: each item with its quantity, how fast it sells and the stock left"></picture></div>
   <div class="mo-b"><div class="n">4,864<small> EGP</small></div><p class="cap">order ready: only what your stock won't cover for 7 days</p><p class="cap">29 items, 31 boxes, 5 suppliers</p></div>
-</a>
+</section>
 
 <section class="ch lit" id="how"><div class="wrap">
   <h2><span class="ln">Keep your system<i>.</i></span> <span class="ln">Grow your sales<i>.</i></span></h2>
@@ -165,7 +167,7 @@
     <a class="it" href="features.html#performance"><span class="name">Performance</span><h3>This week against the week before</h3>
       <div class="fig rows"><div><span>This week</span><b>86,329 EGP</b><i style="--w:100%"></i></div><div><span>Week before</span><b>77,428 EGP</b><i style="--w:90%"></i></div></div><p class="cap">Sales up 11.5% vs the week before. <strong>Why: more invoices and a bigger invoice.</strong></p></a>
     <a class="it" href="features.html#suppliers"><span class="name">Supplier comparison</span><h3>Who to order from</h3>
-      <div class="fig gap"><small>Item</small><small>Your supplier</small><small>Best other</small><span>Antibiotic 1 g</span><s>23%</s><b>27%</b><span>Sleep tablets 3 mg</span><s>24%</s><b>29%</b><span>Hormone 400 mg</span><s>20%</s><b>24%</b></div></a>
+      <div class="fig gap"><small>Item</small><small>Your supplier</small><small>Best other</small><span>Antibiotic 1 g</span><span class="was">23%</span><b>27%</b><span>Sleep tablets 3 mg</span><span class="was">24%</span><b>29%</b><span>Hormone 400 mg</span><span class="was">20%</span><b>24%</b></div></a>
   </div>
   <a class="more" href="features.html">See every feature</a>
 </div></section>
@@ -194,7 +196,7 @@
 
 <footer><div class="wrap">
   <span>© 2026 RxOnyx · Egypt</span>
-  <span class="r"><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a><a href="mailto:rxonyx80@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M2 4.5l6 4.5 6-4.5"/></svg>rxonyx80@gmail.com</a><a href="https://app.rxonyx.com/demo">Try the 3-day demo</a></span>
+  <span class="r"><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="faq.html">FAQ</a><a href="https://wa.me/201041466000?text=Hi%2C%20I%27d%20like%20to%20try%20RxOnyx" target="_blank" rel="noopener" aria-label="WhatsApp +20 104 146 6000"><svg><use href="#waIcon"/></svg>+20 104 146 6000</a><a href="mailto:rxonyx80@gmail.com"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="M2 4.5l6 4.5 6-4.5"/></svg>rxonyx80@gmail.com</a><a href="https://app.rxonyx.com/demo">Try the 3-day demo</a></span>
 </div></footer>
 
 <div class="mbar">
